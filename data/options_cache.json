@@ -2,170 +2,170 @@
   "NIFTY": {
     "symbol": "NIFTY",
     "available": true,
-    "spot": 25607.2,
+    "spot": 26150.55,
     "expiry": "2026-12-01",
-    "pcr": 0.59,
-    "total_ce_oi": 260702195,
-    "total_pe_oi": 153314785,
-    "max_pain": 25700.0,
-    "support": 25000.0,
-    "resistance": 27000.0,
+    "pcr": 1.27,
+    "total_ce_oi": 172692910,
+    "total_pe_oi": 218680475,
+    "max_pain": 25900.0,
+    "support": 25800.0,
+    "resistance": 26500.0,
     "atm_iv": null,
     "chain": [
       {
-        "strike": 24850.0,
-        "ceOI": 10660,
-        "peOI": 1785355
-      },
-      {
-        "strike": 24900.0,
-        "ceOI": 168415,
-        "peOI": 4534855
-      },
-      {
-        "strike": 24950.0,
-        "ceOI": 47970,
-        "peOI": 2253680
-      },
-      {
-        "strike": 25000.0,
-        "ceOI": 585715,
-        "peOI": 9344075
-      },
-      {
-        "strike": 25050.0,
-        "ceOI": 22880,
-        "peOI": 2745795
-      },
-      {
-        "strike": 25100.0,
-        "ceOI": 169910,
-        "peOI": 5260450
-      },
-      {
-        "strike": 25150.0,
-        "ceOI": 63050,
-        "peOI": 2259660
-      },
-      {
-        "strike": 25200.0,
-        "ceOI": 447525,
-        "peOI": 7053670
-      },
-      {
-        "strike": 25250.0,
-        "ceOI": 141050,
-        "peOI": 2548715
-      },
-      {
-        "strike": 25300.0,
-        "ceOI": 600665,
-        "peOI": 5875870
-      },
-      {
-        "strike": 25350.0,
-        "ceOI": 247195,
-        "peOI": 1869335
-      },
-      {
         "strike": 25400.0,
-        "ceOI": 1328210,
-        "peOI": 5949905
+        "ceOI": 822770,
+        "peOI": 8776430
       },
       {
         "strike": 25450.0,
-        "ceOI": 420225,
-        "peOI": 2366520
+        "ceOI": 189345,
+        "peOI": 3728465
       },
       {
         "strike": 25500.0,
-        "ceOI": 3394365,
-        "peOI": 7486505
+        "ceOI": 1675505,
+        "peOI": 13184535
       },
       {
         "strike": 25550.0,
-        "ceOI": 1117415,
-        "peOI": 1831960
+        "ceOI": 558415,
+        "peOI": 4242030
       },
       {
         "strike": 25600.0,
-        "ceOI": 5393570,
-        "peOI": 5510180
+        "ceOI": 1741935,
+        "peOI": 8393125
       },
       {
         "strike": 25650.0,
-        "ceOI": 2920905,
-        "peOI": 1845480
+        "ceOI": 803205,
+        "peOI": 4278365
       },
       {
         "strike": 25700.0,
-        "ceOI": 7901010,
-        "peOI": 4433585
+        "ceOI": 1823120,
+        "peOI": 8790405
       },
       {
         "strike": 25750.0,
-        "ceOI": 4816565,
-        "peOI": 1611675
+        "ceOI": 1192425,
+        "peOI": 5957510
       },
       {
         "strike": 25800.0,
-        "ceOI": 13519415,
-        "peOI": 4695340
+        "ceOI": 4853030,
+        "peOI": 15459405
       },
       {
         "strike": 25850.0,
-        "ceOI": 7771855,
-        "peOI": 1394705
+        "ceOI": 2352350,
+        "peOI": 9857705
       },
       {
         "strike": 25900.0,
-        "ceOI": 11513515,
-        "peOI": 2859350
+        "ceOI": 5074550,
+        "peOI": 9931675
       },
       {
         "strike": 25950.0,
-        "ceOI": 5216900,
-        "peOI": 637975
+        "ceOI": 4766255,
+        "peOI": 6992895
       },
       {
         "strike": 26000.0,
-        "ceOI": 18139030,
-        "peOI": 2605915
+        "ceOI": 10365160,
+        "peOI": 7659470
       },
       {
         "strike": 26050.0,
-        "ceOI": 3749980,
-        "peOI": 186810
+        "ceOI": 3606525,
+        "peOI": 1546480
       },
       {
         "strike": 26100.0,
-        "ceOI": 8902530,
-        "peOI": 394550
+        "ceOI": 6751550,
+        "peOI": 1649050
       },
       {
         "strike": 26150.0,
-        "ceOI": 3842345,
-        "peOI": 98410
+        "ceOI": 4752995,
+        "peOI": 749385
       },
       {
         "strike": 26200.0,
-        "ceOI": 9774050,
-        "peOI": 268320
+        "ceOI": 9514310,
+        "peOI": 915460
       },
       {
         "strike": 26250.0,
-        "ceOI": 3828045,
-        "peOI": 78780
+        "ceOI": 3690375,
+        "peOI": 165490
       },
       {
         "strike": 26300.0,
-        "ceOI": 7551700,
-        "peOI": 391235
+        "ceOI": 7708870,
+        "peOI": 476125
       },
       {
         "strike": 26350.0,
-        "ceOI": 3428685,
-        "peOI": 89310
+        "ceOI": 3922230,
+        "peOI": 108420
+      },
+      {
+        "strike": 26400.0,
+        "ceOI": 6535620,
+        "peOI": 111410
+      },
+      {
+        "strike": 26450.0,
+        "ceOI": 4139265,
+        "peOI": 55770
+      },
+      {
+        "strike": 26500.0,
+        "ceOI": 12649325,
+        "peOI": 219765
+      },
+      {
+        "strike": 26550.0,
+        "ceOI": 2989740,
+        "peOI": 25415
+      },
+      {
+        "strike": 26600.0,
+        "ceOI": 5613790,
+        "peOI": 34060
+      },
+      {
+        "strike": 26650.0,
+        "ceOI": 2036385,
+        "peOI": 17485
+      },
+      {
+        "strike": 26700.0,
+        "ceOI": 5131490,
+        "peOI": 19370
+      },
+      {
+        "strike": 26750.0,
+        "ceOI": 2213575,
+        "peOI": 19110
+      },
+      {
+        "strike": 26800.0,
+        "ceOI": 6016205,
+        "peOI": 10725
+      },
+      {
+        "strike": 26850.0,
+        "ceOI": 1853865,
+        "peOI": 2145
+      },
+      {
+        "strike": 26900.0,
+        "ceOI": 3232840,
+        "peOI": 3250
       }
     ],
     "source": "Moneycontrol"
@@ -173,12 +173,12 @@
   "BANKNIFTY": {
     "symbol": "BANKNIFTY",
     "available": true,
-    "spot": 63040.9,
+    "spot": 64787.15,
     "expiry": "2026-12-29",
-    "pcr": 0.89,
-    "total_ce_oi": 13062780,
-    "total_pe_oi": 11591850,
-    "max_pain": 63500.0,
+    "pcr": 0.95,
+    "total_ce_oi": 12917640,
+    "total_pe_oi": 12325320,
+    "max_pain": 63800.0,
     "support": 65000.0,
     "resistance": 66000.0,
     "atm_iv": null,
@@ -186,37 +186,37 @@
       {
         "strike": 45000.0,
         "ceOI": 0,
-        "peOI": 75720
+        "peOI": 76350
       },
       {
         "strike": 46500.0,
         "ceOI": 0,
-        "peOI": 13530
+        "peOI": 14820
       },
       {
         "strike": 47000.0,
         "ceOI": 900,
-        "peOI": 7140
+        "peOI": 6630
       },
       {
         "strike": 47500.0,
         "ceOI": 30,
-        "peOI": 8340
+        "peOI": 9270
       },
       {
         "strike": 48000.0,
-        "ceOI": 3780,
-        "peOI": 38370
+        "ceOI": 3690,
+        "peOI": 41010
       },
       {
         "strike": 48500.0,
         "ceOI": 60,
-        "peOI": 3450
+        "peOI": 3750
       },
       {
         "strike": 48700.0,
         "ceOI": 0,
-        "peOI": 360
+        "peOI": 390
       },
       {
         "strike": 48800.0,
@@ -230,8 +230,8 @@
       },
       {
         "strike": 49000.0,
-        "ceOI": 1830,
-        "peOI": 17850
+        "ceOI": 1800,
+        "peOI": 19980
       },
       {
         "strike": 49100.0,
@@ -241,37 +241,37 @@
       {
         "strike": 49200.0,
         "ceOI": 0,
-        "peOI": 360
+        "peOI": 540
       },
       {
         "strike": 49300.0,
         "ceOI": 0,
-        "peOI": 1350
+        "peOI": 1380
       },
       {
         "strike": 49400.0,
         "ceOI": 0,
-        "peOI": 90
+        "peOI": 120
       },
       {
         "strike": 49500.0,
         "ceOI": 90,
-        "peOI": 7380
+        "peOI": 8490
       },
       {
         "strike": 49600.0,
         "ceOI": 0,
-        "peOI": 900
+        "peOI": 930
       },
       {
         "strike": 49700.0,
         "ceOI": 0,
-        "peOI": 540
+        "peOI": 420
       },
       {
         "strike": 49800.0,
         "ceOI": 0,
-        "peOI": 960
+        "peOI": 1170
       },
       {
         "strike": 49900.0,
@@ -280,33 +280,33 @@
       },
       {
         "strike": 50000.0,
-        "ceOI": 97410,
-        "peOI": 187230
+        "ceOI": 97350,
+        "peOI": 218070
       },
       {
         "strike": 50100.0,
         "ceOI": 60,
-        "peOI": 330
+        "peOI": 240
       },
       {
         "strike": 50200.0,
         "ceOI": 0,
-        "peOI": 660
+        "peOI": 630
       },
       {
         "strike": 50300.0,
         "ceOI": 0,
-        "peOI": 600
+        "peOI": 540
       },
       {
         "strike": 50400.0,
         "ceOI": 0,
-        "peOI": 510
+        "peOI": 480
       },
       {
         "strike": 50500.0,
         "ceOI": 690,
-        "peOI": 4260
+        "peOI": 4320
       },
       {
         "strike": 50600.0,
@@ -316,12 +316,12 @@
       {
         "strike": 50700.0,
         "ceOI": 0,
-        "peOI": 330
+        "peOI": 270
       },
       {
         "strike": 50800.0,
         "ceOI": 0,
-        "peOI": 240
+        "peOI": 300
       },
       {
         "strike": 50900.0,
@@ -330,8 +330,8 @@
       },
       {
         "strike": 51000.0,
-        "ceOI": 9840,
-        "peOI": 53190
+        "ceOI": 9720,
+        "peOI": 55200
       },
       {
         "strike": 51100.0,
@@ -341,37 +341,37 @@
       {
         "strike": 51200.0,
         "ceOI": 0,
-        "peOI": 600
+        "peOI": 810
       },
       {
         "strike": 51300.0,
         "ceOI": 0,
-        "peOI": 2850
+        "peOI": 2940
       },
       {
         "strike": 51400.0,
         "ceOI": 0,
-        "peOI": 930
+        "peOI": 840
       },
       {
         "strike": 51500.0,
         "ceOI": 480,
-        "peOI": 13440
+        "peOI": 12510
       },
       {
         "strike": 51600.0,
         "ceOI": 0,
-        "peOI": 2370
+        "peOI": 690
       },
       {
         "strike": 51700.0,
         "ceOI": 0,
-        "peOI": 690
+        "peOI": 600
       },
       {
         "strike": 51800.0,
         "ceOI": 0,
-        "peOI": 930
+        "peOI": 780
       },
       {
         "strike": 51900.0,
@@ -380,123 +380,123 @@
       },
       {
         "strike": 52000.0,
-        "ceOI": 8190,
-        "peOI": 66810
+        "ceOI": 8460,
+        "peOI": 89100
       },
       {
         "strike": 52100.0,
         "ceOI": 0,
-        "peOI": 990
+        "peOI": 780
       },
       {
         "strike": 52200.0,
         "ceOI": 0,
-        "peOI": 1860
+        "peOI": 3660
       },
       {
         "strike": 52300.0,
         "ceOI": 0,
-        "peOI": 2280
+        "peOI": 2220
       },
       {
         "strike": 52400.0,
         "ceOI": 60,
-        "peOI": 2010
+        "peOI": 1860
       },
       {
         "strike": 52500.0,
         "ceOI": 540,
-        "peOI": 25170
+        "peOI": 24960
       },
       {
         "strike": 52600.0,
         "ceOI": 240,
-        "peOI": 1800
+        "peOI": 600
       },
       {
         "strike": 52700.0,
         "ceOI": 300,
-        "peOI": 1200
+        "peOI": 510
       },
       {
         "strike": 52800.0,
         "ceOI": 240,
-        "peOI": 1890
+        "peOI": 1860
       },
       {
         "strike": 52900.0,
         "ceOI": 300,
-        "peOI": 1980
+        "peOI": 840
       },
       {
         "strike": 53000.0,
-        "ceOI": 73680,
-        "peOI": 161190
+        "ceOI": 73650,
+        "peOI": 159960
       },
       {
         "strike": 53100.0,
         "ceOI": 240,
-        "peOI": 2070
+        "peOI": 1920
       },
       {
         "strike": 53200.0,
         "ceOI": 240,
-        "peOI": 2310
+        "peOI": 2010
       },
       {
         "strike": 53300.0,
         "ceOI": 300,
-        "peOI": 2490
+        "peOI": 2550
       },
       {
         "strike": 53400.0,
         "ceOI": 270,
-        "peOI": 1860
+        "peOI": 1410
       },
       {
         "strike": 53500.0,
         "ceOI": 1080,
-        "peOI": 23880
+        "peOI": 22440
       },
       {
         "strike": 53600.0,
-        "ceOI": 360,
-        "peOI": 3540
+        "ceOI": 330,
+        "peOI": 2880
       },
       {
         "strike": 53700.0,
-        "ceOI": 750,
-        "peOI": 2010
+        "ceOI": 720,
+        "peOI": 1530
       },
       {
         "strike": 53800.0,
         "ceOI": 1170,
-        "peOI": 1830
+        "peOI": 1770
       },
       {
         "strike": 53900.0,
         "ceOI": 630,
-        "peOI": 1320
+        "peOI": 1290
       },
       {
         "strike": 54000.0,
-        "ceOI": 70590,
-        "peOI": 181170
+        "ceOI": 69570,
+        "peOI": 181920
       },
       {
         "strike": 54100.0,
-        "ceOI": 810,
-        "peOI": 1500
+        "ceOI": 780,
+        "peOI": 870
       },
       {
         "strike": 54200.0,
         "ceOI": 600,
-        "peOI": 1920
+        "peOI": 3930
       },
       {
         "strike": 54300.0,
         "ceOI": 690,
-        "peOI": 1230
+        "peOI": 1320
       },
       {
         "strike": 54400.0,
@@ -506,32 +506,32 @@
       {
         "strike": 54500.0,
         "ceOI": 11460,
-        "peOI": 23400
+        "peOI": 22890
       },
       {
         "strike": 54600.0,
         "ceOI": 1140,
-        "peOI": 2040
+        "peOI": 2430
       },
       {
         "strike": 54700.0,
         "ceOI": 960,
-        "peOI": 1020
+        "peOI": 2190
       },
       {
         "strike": 54800.0,
         "ceOI": 2610,
-        "peOI": 2640
+        "peOI": 3480
       },
       {
         "strike": 54900.0,
         "ceOI": 1830,
-        "peOI": 4560
+        "peOI": 4260
       },
       {
         "strike": 55000.0,
-        "ceOI": 129930,
-        "peOI": 376740
+        "ceOI": 129630,
+        "peOI": 331710
       },
       {
         "strike": 55100.0,
@@ -540,188 +540,188 @@
       },
       {
         "strike": 55200.0,
-        "ceOI": 3000,
-        "peOI": 3060
+        "ceOI": 2670,
+        "peOI": 3570
       },
       {
         "strike": 55300.0,
         "ceOI": 1170,
-        "peOI": 1830
+        "peOI": 2250
       },
       {
         "strike": 55400.0,
         "ceOI": 1620,
-        "peOI": 6450
+        "peOI": 6270
       },
       {
         "strike": 55500.0,
-        "ceOI": 12990,
-        "peOI": 113670
+        "ceOI": 12720,
+        "peOI": 95490
       },
       {
         "strike": 55600.0,
         "ceOI": 1590,
-        "peOI": 3150
+        "peOI": 3090
       },
       {
         "strike": 55700.0,
         "ceOI": 1680,
-        "peOI": 3360
+        "peOI": 3300
       },
       {
         "strike": 55800.0,
-        "ceOI": 2400,
-        "peOI": 7740
+        "ceOI": 2460,
+        "peOI": 7230
       },
       {
         "strike": 55900.0,
         "ceOI": 3000,
-        "peOI": 5130
+        "peOI": 4830
       },
       {
         "strike": 56000.0,
-        "ceOI": 76320,
-        "peOI": 217230
+        "ceOI": 79350,
+        "peOI": 205200
       },
       {
         "strike": 56100.0,
         "ceOI": 2310,
-        "peOI": 5610
+        "peOI": 4650
       },
       {
         "strike": 56200.0,
         "ceOI": 3360,
-        "peOI": 4050
+        "peOI": 3780
       },
       {
         "strike": 56300.0,
         "ceOI": 1560,
-        "peOI": 15150
+        "peOI": 11010
       },
       {
         "strike": 56400.0,
-        "ceOI": 2220,
-        "peOI": 7740
+        "ceOI": 2160,
+        "peOI": 6420
       },
       {
         "strike": 56500.0,
-        "ceOI": 25080,
-        "peOI": 200880
+        "ceOI": 24930,
+        "peOI": 176580
       },
       {
         "strike": 56600.0,
         "ceOI": 3600,
-        "peOI": 4800
+        "peOI": 3840
       },
       {
         "strike": 56700.0,
         "ceOI": 1380,
-        "peOI": 4200
+        "peOI": 4380
       },
       {
         "strike": 56800.0,
         "ceOI": 4980,
-        "peOI": 6660
+        "peOI": 5190
       },
       {
         "strike": 56900.0,
         "ceOI": 3780,
-        "peOI": 4920
+        "peOI": 5070
       },
       {
         "strike": 57000.0,
-        "ceOI": 112470,
-        "peOI": 510900
+        "ceOI": 111810,
+        "peOI": 437880
       },
       {
         "strike": 57100.0,
         "ceOI": 4200,
-        "peOI": 7500
+        "peOI": 7620
       },
       {
         "strike": 57200.0,
-        "ceOI": 3450,
-        "peOI": 23400
+        "ceOI": 3390,
+        "peOI": 23280
       },
       {
         "strike": 57300.0,
         "ceOI": 1770,
-        "peOI": 7110
+        "peOI": 9450
       },
       {
         "strike": 57400.0,
         "ceOI": 1110,
-        "peOI": 10260
+        "peOI": 10140
       },
       {
         "strike": 57500.0,
-        "ceOI": 57060,
-        "peOI": 195630
+        "ceOI": 56340,
+        "peOI": 185730
       },
       {
         "strike": 57600.0,
-        "ceOI": 2580,
+        "ceOI": 2550,
         "peOI": 6660
       },
       {
         "strike": 57700.0,
         "ceOI": 1200,
-        "peOI": 11850
+        "peOI": 9810
       },
       {
         "strike": 57800.0,
-        "ceOI": 1980,
-        "peOI": 12210
+        "ceOI": 1950,
+        "peOI": 13980
       },
       {
         "strike": 57900.0,
         "ceOI": 6840,
-        "peOI": 5280
+        "peOI": 5160
       },
       {
         "strike": 58000.0,
-        "ceOI": 145890,
-        "peOI": 620100
+        "ceOI": 147930,
+        "peOI": 634890
       },
       {
         "strike": 58100.0,
         "ceOI": 2070,
-        "peOI": 11940
+        "peOI": 7170
       },
       {
         "strike": 58200.0,
         "ceOI": 2730,
-        "peOI": 8310
+        "peOI": 7500
       },
       {
         "strike": 58300.0,
         "ceOI": 2100,
-        "peOI": 7410
+        "peOI": 14970
       },
       {
         "strike": 58400.0,
         "ceOI": 2760,
-        "peOI": 5550
+        "peOI": 4620
       },
       {
         "strike": 58500.0,
-        "ceOI": 69210,
-        "peOI": 212670
+        "ceOI": 68520,
+        "peOI": 252450
       },
       {
         "strike": 58600.0,
         "ceOI": 1710,
-        "peOI": 23730
+        "peOI": 12000
       },
       {
         "strike": 58700.0,
         "ceOI": 1770,
-        "peOI": 14370
+        "peOI": 19290
       },
       {
         "strike": 58800.0,
         "ceOI": 1260,
-        "peOI": 12630
+        "peOI": 19320
       },
       {
         "strike": 58900.0,
@@ -730,596 +730,596 @@
       },
       {
         "strike": 59000.0,
-        "ceOI": 92190,
-        "peOI": 463320
+        "ceOI": 97710,
+        "peOI": 503370
       },
       {
         "strike": 59100.0,
         "ceOI": 2430,
-        "peOI": 12960
+        "peOI": 12330
       },
       {
         "strike": 59200.0,
         "ceOI": 2160,
-        "peOI": 13050
+        "peOI": 11040
       },
       {
         "strike": 59300.0,
         "ceOI": 2190,
-        "peOI": 9360
+        "peOI": 9330
       },
       {
         "strike": 59400.0,
         "ceOI": 2100,
-        "peOI": 10260
+        "peOI": 13440
       },
       {
         "strike": 59500.0,
-        "ceOI": 43680,
-        "peOI": 163920
+        "ceOI": 45030,
+        "peOI": 162240
       },
       {
         "strike": 59600.0,
-        "ceOI": 2700,
-        "peOI": 19260
+        "ceOI": 2730,
+        "peOI": 18270
       },
       {
         "strike": 59700.0,
         "ceOI": 5580,
-        "peOI": 11400
+        "peOI": 9360
       },
       {
         "strike": 59800.0,
         "ceOI": 3210,
-        "peOI": 11670
+        "peOI": 29790
       },
       {
         "strike": 59900.0,
-        "ceOI": 14670,
-        "peOI": 13680
+        "ceOI": 14640,
+        "peOI": 23460
       },
       {
         "strike": 60000.0,
-        "ceOI": 247620,
-        "peOI": 680070
+        "ceOI": 252330,
+        "peOI": 788100
       },
       {
         "strike": 60100.0,
-        "ceOI": 9000,
-        "peOI": 10320
+        "ceOI": 8970,
+        "peOI": 19590
       },
       {
         "strike": 60200.0,
         "ceOI": 1230,
-        "peOI": 7530
+        "peOI": 11670
       },
       {
         "strike": 60300.0,
-        "ceOI": 1800,
-        "peOI": 9900
+        "ceOI": 1740,
+        "peOI": 17580
       },
       {
         "strike": 60400.0,
         "ceOI": 1140,
-        "peOI": 8370
+        "peOI": 10830
       },
       {
         "strike": 60500.0,
-        "ceOI": 20160,
-        "peOI": 212100
+        "ceOI": 19440,
+        "peOI": 225210
       },
       {
         "strike": 60600.0,
-        "ceOI": 1470,
-        "peOI": 16980
+        "ceOI": 1410,
+        "peOI": 18480
       },
       {
         "strike": 60700.0,
-        "ceOI": 1680,
-        "peOI": 17970
+        "ceOI": 1710,
+        "peOI": 13770
       },
       {
         "strike": 60800.0,
         "ceOI": 1860,
-        "peOI": 26670
-      },
-      {
-        "strike": 60900.0,
-        "ceOI": 3000,
-        "peOI": 13800
-      },
-      {
-        "strike": 61000.0,
-        "ceOI": 152550,
-        "peOI": 478770
-      },
-      {
-        "strike": 61100.0,
-        "ceOI": 2580,
-        "peOI": 15600
-      },
-      {
-        "strike": 61200.0,
-        "ceOI": 4800,
-        "peOI": 12780
-      },
-      {
-        "strike": 61300.0,
-        "ceOI": 10350,
-        "peOI": 21900
-      },
-      {
-        "strike": 61400.0,
-        "ceOI": 1710,
-        "peOI": 19290
-      },
-      {
-        "strike": 61500.0,
-        "ceOI": 80550,
-        "peOI": 290010
-      },
-      {
-        "strike": 61600.0,
-        "ceOI": 2730,
-        "peOI": 11790
-      },
-      {
-        "strike": 61700.0,
-        "ceOI": 2940,
-        "peOI": 16680
-      },
-      {
-        "strike": 61800.0,
-        "ceOI": 7890,
-        "peOI": 22080
-      },
-      {
-        "strike": 61900.0,
-        "ceOI": 4560,
-        "peOI": 18630
-      },
-      {
-        "strike": 62000.0,
-        "ceOI": 180300,
-        "peOI": 516270
-      },
-      {
-        "strike": 62100.0,
-        "ceOI": 4980,
-        "peOI": 19350
-      },
-      {
-        "strike": 62200.0,
-        "ceOI": 20250,
-        "peOI": 24600
-      },
-      {
-        "strike": 62300.0,
-        "ceOI": 11580,
-        "peOI": 21540
-      },
-      {
-        "strike": 62400.0,
-        "ceOI": 8940,
-        "peOI": 17040
-      },
-      {
-        "strike": 62500.0,
-        "ceOI": 115020,
-        "peOI": 221850
-      },
-      {
-        "strike": 62600.0,
-        "ceOI": 12150,
         "peOI": 25170
       },
       {
+        "strike": 60900.0,
+        "ceOI": 3030,
+        "peOI": 15450
+      },
+      {
+        "strike": 61000.0,
+        "ceOI": 151860,
+        "peOI": 537090
+      },
+      {
+        "strike": 61100.0,
+        "ceOI": 2430,
+        "peOI": 17520
+      },
+      {
+        "strike": 61200.0,
+        "ceOI": 4050,
+        "peOI": 14730
+      },
+      {
+        "strike": 61300.0,
+        "ceOI": 10230,
+        "peOI": 21420
+      },
+      {
+        "strike": 61400.0,
+        "ceOI": 1530,
+        "peOI": 20280
+      },
+      {
+        "strike": 61500.0,
+        "ceOI": 80130,
+        "peOI": 300420
+      },
+      {
+        "strike": 61600.0,
+        "ceOI": 2610,
+        "peOI": 15420
+      },
+      {
+        "strike": 61700.0,
+        "ceOI": 2910,
+        "peOI": 16440
+      },
+      {
+        "strike": 61800.0,
+        "ceOI": 7530,
+        "peOI": 26100
+      },
+      {
+        "strike": 61900.0,
+        "ceOI": 4290,
+        "peOI": 23910
+      },
+      {
+        "strike": 62000.0,
+        "ceOI": 184800,
+        "peOI": 592410
+      },
+      {
+        "strike": 62100.0,
+        "ceOI": 4920,
+        "peOI": 24060
+      },
+      {
+        "strike": 62200.0,
+        "ceOI": 20160,
+        "peOI": 26760
+      },
+      {
+        "strike": 62300.0,
+        "ceOI": 11490,
+        "peOI": 26790
+      },
+      {
+        "strike": 62400.0,
+        "ceOI": 7650,
+        "peOI": 22530
+      },
+      {
+        "strike": 62500.0,
+        "ceOI": 110670,
+        "peOI": 219510
+      },
+      {
+        "strike": 62600.0,
+        "ceOI": 9720,
+        "peOI": 26640
+      },
+      {
         "strike": 62700.0,
-        "ceOI": 13410,
-        "peOI": 28620
+        "ceOI": 12870,
+        "peOI": 31140
       },
       {
         "strike": 62800.0,
-        "ceOI": 14790,
-        "peOI": 36930
+        "ceOI": 12540,
+        "peOI": 32550
       },
       {
         "strike": 62900.0,
-        "ceOI": 32580,
-        "peOI": 37560
+        "ceOI": 31350,
+        "peOI": 36180
       },
       {
         "strike": 63000.0,
-        "ceOI": 532260,
-        "peOI": 626790
+        "ceOI": 499350,
+        "peOI": 639090
       },
       {
         "strike": 63100.0,
-        "ceOI": 40830,
-        "peOI": 35070
+        "ceOI": 36780,
+        "peOI": 37680
       },
       {
         "strike": 63200.0,
-        "ceOI": 63180,
-        "peOI": 51420
+        "ceOI": 38490,
+        "peOI": 47910
       },
       {
         "strike": 63300.0,
-        "ceOI": 91860,
-        "peOI": 65700
+        "ceOI": 54810,
+        "peOI": 56640
       },
       {
         "strike": 63400.0,
-        "ceOI": 86340,
-        "peOI": 62280
+        "ceOI": 43350,
+        "peOI": 62700
       },
       {
         "strike": 63500.0,
-        "ceOI": 429810,
-        "peOI": 380160
+        "ceOI": 350100,
+        "peOI": 399210
       },
       {
         "strike": 63600.0,
-        "ceOI": 86130,
-        "peOI": 67560
+        "ceOI": 54480,
+        "peOI": 76650
       },
       {
         "strike": 63700.0,
-        "ceOI": 74760,
-        "peOI": 51450
+        "ceOI": 41550,
+        "peOI": 51150
       },
       {
         "strike": 63800.0,
-        "ceOI": 105090,
-        "peOI": 52650
+        "ceOI": 75150,
+        "peOI": 81150
       },
       {
         "strike": 63900.0,
-        "ceOI": 97590,
-        "peOI": 54870
+        "ceOI": 84270,
+        "peOI": 75120
       },
       {
         "strike": 64000.0,
-        "ceOI": 824160,
-        "peOI": 580950
+        "ceOI": 797340,
+        "peOI": 666720
       },
       {
         "strike": 64100.0,
-        "ceOI": 88710,
-        "peOI": 33930
+        "ceOI": 108480,
+        "peOI": 64170
       },
       {
         "strike": 64200.0,
-        "ceOI": 111780,
-        "peOI": 92850
+        "ceOI": 175350,
+        "peOI": 132120
       },
       {
         "strike": 64300.0,
-        "ceOI": 51180,
-        "peOI": 24930
+        "ceOI": 108600,
+        "peOI": 43560
       },
       {
         "strike": 64400.0,
-        "ceOI": 38880,
-        "peOI": 28110
+        "ceOI": 74430,
+        "peOI": 71640
       },
       {
         "strike": 64500.0,
-        "ceOI": 249000,
-        "peOI": 88140
+        "ceOI": 242280,
+        "peOI": 115140
       },
       {
         "strike": 64600.0,
-        "ceOI": 42210,
-        "peOI": 17400
+        "ceOI": 68790,
+        "peOI": 42000
       },
       {
         "strike": 64700.0,
-        "ceOI": 36030,
-        "peOI": 7710
+        "ceOI": 39840,
+        "peOI": 8280
       },
       {
         "strike": 64800.0,
-        "ceOI": 39270,
-        "peOI": 4770
+        "ceOI": 39150,
+        "peOI": 25770
       },
       {
         "strike": 64900.0,
-        "ceOI": 32550,
-        "peOI": 5550
+        "ceOI": 35160,
+        "peOI": 10290
       },
       {
         "strike": 65000.0,
-        "ceOI": 1180650,
-        "peOI": 894420
+        "ceOI": 1131150,
+        "peOI": 924750
       },
       {
         "strike": 65100.0,
-        "ceOI": 28050,
-        "peOI": 5670
+        "ceOI": 28170,
+        "peOI": 6990
       },
       {
         "strike": 65200.0,
-        "ceOI": 31830,
-        "peOI": 4500
+        "ceOI": 29640,
+        "peOI": 5250
       },
       {
         "strike": 65300.0,
-        "ceOI": 34230,
-        "peOI": 20670
+        "ceOI": 35580,
+        "peOI": 20520
       },
       {
         "strike": 65400.0,
-        "ceOI": 27690,
-        "peOI": 2970
+        "ceOI": 28320,
+        "peOI": 2490
       },
       {
         "strike": 65500.0,
-        "ceOI": 163200,
-        "peOI": 16740
+        "ceOI": 162450,
+        "peOI": 27660
       },
       {
         "strike": 65600.0,
-        "ceOI": 26760,
-        "peOI": 2280
+        "ceOI": 25050,
+        "peOI": 2310
       },
       {
         "strike": 65700.0,
-        "ceOI": 33510,
-        "peOI": 1500
+        "ceOI": 27540,
+        "peOI": 1920
       },
       {
         "strike": 65800.0,
-        "ceOI": 48900,
-        "peOI": 1710
+        "ceOI": 31980,
+        "peOI": 2190
       },
       {
         "strike": 65900.0,
-        "ceOI": 31230,
-        "peOI": 1350
+        "ceOI": 27930,
+        "peOI": 1800
       },
       {
         "strike": 66000.0,
-        "ceOI": 1586760,
-        "peOI": 826590
+        "ceOI": 1620750,
+        "peOI": 829680
       },
       {
         "strike": 66100.0,
-        "ceOI": 58260,
+        "ceOI": 59490,
         "peOI": 1680
       },
       {
         "strike": 66200.0,
-        "ceOI": 27660,
-        "peOI": 1380
+        "ceOI": 26310,
+        "peOI": 1260
       },
       {
         "strike": 66300.0,
-        "ceOI": 22530,
-        "peOI": 1290
+        "ceOI": 22410,
+        "peOI": 1380
       },
       {
         "strike": 66400.0,
-        "ceOI": 27630,
-        "peOI": 750
+        "ceOI": 26430,
+        "peOI": 870
       },
       {
         "strike": 66500.0,
-        "ceOI": 183240,
-        "peOI": 3900
+        "ceOI": 186450,
+        "peOI": 4170
       },
       {
         "strike": 66600.0,
-        "ceOI": 38160,
-        "peOI": 660
+        "ceOI": 27450,
+        "peOI": 510
       },
       {
         "strike": 66700.0,
-        "ceOI": 28560,
+        "ceOI": 24150,
         "peOI": 270
       },
       {
         "strike": 66800.0,
-        "ceOI": 34560,
+        "ceOI": 28710,
         "peOI": 390
       },
       {
         "strike": 66900.0,
-        "ceOI": 32760,
+        "ceOI": 32190,
         "peOI": 150
       },
       {
         "strike": 67000.0,
-        "ceOI": 597630,
-        "peOI": 56730
+        "ceOI": 555270,
+        "peOI": 63690
       },
       {
         "strike": 67100.0,
-        "ceOI": 24990,
+        "ceOI": 23850,
         "peOI": 150
       },
       {
         "strike": 67200.0,
-        "ceOI": 24150,
+        "ceOI": 18960,
         "peOI": 0
       },
       {
         "strike": 67300.0,
-        "ceOI": 23820,
+        "ceOI": 26880,
         "peOI": 0
       },
       {
         "strike": 67400.0,
-        "ceOI": 15030,
+        "ceOI": 13650,
         "peOI": 150
       },
       {
         "strike": 67500.0,
-        "ceOI": 128340,
+        "ceOI": 125490,
         "peOI": 0
       },
       {
         "strike": 67600.0,
-        "ceOI": 12090,
+        "ceOI": 16170,
         "peOI": 0
       },
       {
         "strike": 67700.0,
-        "ceOI": 14910,
+        "ceOI": 17040,
         "peOI": 0
       },
       {
         "strike": 67800.0,
-        "ceOI": 17130,
+        "ceOI": 21270,
         "peOI": 0
       },
       {
         "strike": 67900.0,
-        "ceOI": 9660,
+        "ceOI": 9480,
         "peOI": 0
       },
       {
         "strike": 68000.0,
-        "ceOI": 531420,
-        "peOI": 45990
+        "ceOI": 566580,
+        "peOI": 45210
       },
       {
         "strike": 68100.0,
-        "ceOI": 20610,
+        "ceOI": 21120,
         "peOI": 180
       },
       {
         "strike": 68200.0,
-        "ceOI": 27120,
+        "ceOI": 18420,
         "peOI": 0
       },
       {
         "strike": 68300.0,
-        "ceOI": 8190,
+        "ceOI": 9570,
         "peOI": 0
       },
       {
         "strike": 68400.0,
-        "ceOI": 19830,
+        "ceOI": 25650,
         "peOI": 0
       },
       {
         "strike": 68500.0,
-        "ceOI": 83430,
+        "ceOI": 91320,
         "peOI": 0
       },
       {
         "strike": 68600.0,
-        "ceOI": 9210,
+        "ceOI": 9900,
         "peOI": 0
       },
       {
         "strike": 68700.0,
-        "ceOI": 7980,
+        "ceOI": 8940,
         "peOI": 0
       },
       {
         "strike": 68800.0,
-        "ceOI": 9600,
+        "ceOI": 11910,
         "peOI": 0
       },
       {
         "strike": 68900.0,
-        "ceOI": 10860,
+        "ceOI": 16170,
         "peOI": 0
       },
       {
         "strike": 69000.0,
-        "ceOI": 692130,
-        "peOI": 6480
+        "ceOI": 605730,
+        "peOI": 6690
       },
       {
         "strike": 69100.0,
-        "ceOI": 6300,
+        "ceOI": 6810,
         "peOI": 0
       },
       {
         "strike": 69200.0,
-        "ceOI": 7920,
+        "ceOI": 7890,
         "peOI": 0
       },
       {
         "strike": 69300.0,
-        "ceOI": 5040,
+        "ceOI": 4530,
         "peOI": 0
       },
       {
         "strike": 69400.0,
-        "ceOI": 7920,
+        "ceOI": 8550,
         "peOI": 0
       },
       {
         "strike": 69500.0,
-        "ceOI": 90990,
+        "ceOI": 86280,
         "peOI": 0
       },
       {
         "strike": 69600.0,
-        "ceOI": 6930,
+        "ceOI": 5610,
         "peOI": 0
       },
       {
         "strike": 69700.0,
-        "ceOI": 7620,
+        "ceOI": 8580,
         "peOI": 0
       },
       {
         "strike": 69800.0,
-        "ceOI": 9540,
+        "ceOI": 5670,
         "peOI": 0
       },
       {
         "strike": 69900.0,
-        "ceOI": 6450,
+        "ceOI": 6870,
         "peOI": 0
       },
       {
         "strike": 70000.0,
-        "ceOI": 881100,
-        "peOI": 80070
+        "ceOI": 985830,
+        "peOI": 79410
       },
       {
         "strike": 70100.0,
-        "ceOI": 5820,
+        "ceOI": 7260,
         "peOI": 0
       },
       {
         "strike": 70200.0,
-        "ceOI": 5580,
+        "ceOI": 6180,
         "peOI": 0
       },
       {
         "strike": 70300.0,
-        "ceOI": 8100,
+        "ceOI": 6600,
         "peOI": 0
       },
       {
         "strike": 70500.0,
-        "ceOI": 161250,
+        "ceOI": 151620,
         "peOI": 0
       },
       {
         "strike": 71000.0,
-        "ceOI": 237600,
+        "ceOI": 230220,
         "peOI": 0
       },
       {
         "strike": 71500.0,
-        "ceOI": 67950,
+        "ceOI": 57570,
         "peOI": 0
       },
       {
         "strike": 72000.0,
-        "ceOI": 340620,
+        "ceOI": 417660,
         "peOI": 0
       }
     ],
     "source": "Moneycontrol"
   },
-  "updated": "2026-11-27T13:39:24.628254Z"
+  "updated": "2026-11-30T15:05:40.603210Z"
 }
