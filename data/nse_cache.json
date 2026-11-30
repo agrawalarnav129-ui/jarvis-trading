@@ -1,20 +1,20 @@
 {
-  "updated": "2026-11-30T03:01:31.205640Z",
+  "updated": "2026-11-30T13:21:50.733308Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "27-Nov-2026",
+    "date": "30-Nov-2026",
     "fii": {
-      "buy": 14259.45,
-      "sell": 12625.12,
-      "net": 1634.33
+      "buy": 75861.33,
+      "sell": 69555.96,
+      "net": 6305.37
     },
     "dii": {
-      "buy": 17263.65,
-      "sell": 17820.07,
-      "net": -556.42
+      "buy": 21393.33,
+      "sell": 23698.88,
+      "net": -2305.55
     },
-    "net_combined": 1077.91
+    "net_combined": 3999.82
   },
   "corporate": [
     {
@@ -58,6 +58,13 @@
       "symbol": "DAVANGERE",
       "company": "Davangere Sugar Company Limited",
       "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-02",
+      "date_str": "02 Dec",
+      "symbol": "DAVANGERE",
+      "company": "Davangere Sugar Company Limited",
+      "purpose": "Board meeting Rescheduled"
     },
     {
       "date": "2026-12-02",
@@ -107,6 +114,20 @@
       "symbol": "JKSHAH",
       "company": "J.K.Shah Commerce Education Limited",
       "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-03",
+      "date_str": "03 Dec",
+      "symbol": "MELSTAR",
+      "company": "Melstar Information Technologies Limit",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-03",
+      "date_str": "03 Dec",
+      "symbol": "PANAMAPET",
+      "company": "Panama Petrochem Limited",
+      "purpose": "Buyback"
     },
     {
       "date": "2026-12-04",
