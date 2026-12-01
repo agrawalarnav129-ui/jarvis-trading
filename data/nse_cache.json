@@ -1,71 +1,22 @@
 {
-  "updated": "2026-12-01T03:01:18.571130Z",
+  "updated": "2026-12-01T20:49:58.707375Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "30-Nov-2026",
+    "date": "01-Dec-2026",
     "fii": {
-      "buy": 75861.33,
-      "sell": 69555.96,
-      "net": 6305.37
+      "buy": 18270.23,
+      "sell": 17666.17,
+      "net": 604.06
     },
     "dii": {
-      "buy": 21393.33,
-      "sell": 23698.88,
-      "net": -2305.55
+      "buy": 16116.61,
+      "sell": 16235.97,
+      "net": -119.36
     },
-    "net_combined": 3999.82
+    "net_combined": 484.7
   },
   "corporate": [
-    {
-      "date": "2026-12-02",
-      "date_str": "02 Dec",
-      "symbol": "DAVANGERE",
-      "company": "Davangere Sugar Company Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-02",
-      "date_str": "02 Dec",
-      "symbol": "DAVANGERE",
-      "company": "Davangere Sugar Company Limited",
-      "purpose": "Board meeting Rescheduled"
-    },
-    {
-      "date": "2026-12-02",
-      "date_str": "02 Dec",
-      "symbol": "PATELENG",
-      "company": "Patel Engineering Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-02",
-      "date_str": "02 Dec",
-      "symbol": "PATELENG",
-      "company": "Patel Engineering Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-02",
-      "date_str": "02 Dec",
-      "symbol": "SHUKRAMED",
-      "company": "Shukra Medtech Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-02",
-      "date_str": "02 Dec",
-      "symbol": "SUKHJITS",
-      "company": "Sukhjit Starch & Chemicals Limited",
-      "purpose": "Buyback"
-    },
-    {
-      "date": "2026-12-02",
-      "date_str": "02 Dec",
-      "symbol": "SUPRIYA",
-      "company": "Supriya Lifescience Limited",
-      "purpose": "Buyback"
-    },
     {
       "date": "2026-12-03",
       "date_str": "03 Dec",
@@ -111,6 +62,27 @@
     {
       "date": "2026-12-04",
       "date_str": "04 Dec",
+      "symbol": "AQYLON",
+      "company": "Aqylon Nexus Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-04",
+      "date_str": "04 Dec",
+      "symbol": "DSSL",
+      "company": "Dynacons Systems & Solutions Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-04",
+      "date_str": "04 Dec",
+      "symbol": "IDFCFIRSTB",
+      "company": "IDFC First Bank Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-04",
+      "date_str": "04 Dec",
       "symbol": "INDIGOPNTS",
       "company": "Indigo Paints Limited",
       "purpose": "Buyback"
@@ -142,6 +114,20 @@
       "symbol": "STEAMHOUSE",
       "company": "Steamhouse India Limited",
       "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-07",
+      "date_str": "07 Dec",
+      "symbol": "HILTON",
+      "company": "Hilton Metal Forging Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-09",
+      "date_str": "09 Dec",
+      "symbol": "LEMERITE",
+      "company": "Le Merite Exports Limited",
+      "purpose": "Fund Raising/Other business ma"
     }
   ]
 }
