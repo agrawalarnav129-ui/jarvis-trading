@@ -1,0 +1,33 @@
+{
+  "URBANCO.NS": [],
+  "QPOWER.NS": [],
+  "NH.NS": [],
+  "ABBOTINDIA.NS": [
+    "BB_SQUEEZE_SETUP"
+  ],
+  "SUDEEPPHRM.NS": [],
+  "UNOMINDA.NS": [],
+  "COHANCE.NS": [],
+  "GRAPHITE.NS": [],
+  "ENRIN.NS": [],
+  "PTCIL.NS": [
+    "BB_SQUEEZE_SETUP"
+  ],
+  "ZENTEC.NS": [
+    "BB_SQUEEZE_SETUP",
+    "MOMENTUM_CONT"
+  ],
+  "AARTIPHARM.NS": [
+    "BB_SQUEEZE_SETUP",
+    "MOMENTUM_CONT"
+  ],
+  "CYIENT.NS": [
+    "BB_SQUEEZE_SETUP"
+  ],
+  "AUROPHARMA.NS": [
+    "MOMENTUM_CONT"
+  ],
+  "YATHARTH.NS": [
+    "MOMENTUM_CONT"
+  ]
+}
