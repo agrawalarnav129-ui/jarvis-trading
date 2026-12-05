@@ -1,117 +1,112 @@
 {
-  "updated": "2026-12-04T04:06:47.306786Z",
+  "updated": "2026-12-05T03:00:58.195885Z",
   "fii_dii": {
     "available": true,
-    "source": "NSE provisional (cached)",
-    "date": "02-Dec-2026",
+    "source": "NSE provisional",
+    "date": "04-Dec-2026",
     "fii": {
-      "buy": 18495.01,
-      "sell": 17206.61,
-      "net": 1288.4
+      "buy": 12452.48,
+      "sell": 12908.79,
+      "net": -456.31
     },
     "dii": {
-      "buy": 17077.29,
-      "sell": 14809.26,
-      "net": 2268.03
+      "buy": 16147.01,
+      "sell": 15403.82,
+      "net": 743.19
     },
-    "net_combined": 3556.43
+    "net_combined": 286.88
   },
   "corporate": [
     {
-      "date_str": "04 Dec",
-      "symbol": "AQYLON",
-      "company": "Aqylon Nexus Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date_str": "04 Dec",
-      "symbol": "DSSL",
-      "company": "Dynacons Systems & Solutions Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date_str": "04 Dec",
-      "symbol": "IDFCFIRSTB",
-      "company": "IDFC First Bank Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date_str": "04 Dec",
-      "symbol": "INDIGOPNTS",
-      "company": "Indigo Paints Limited",
-      "purpose": "Buyback"
-    },
-    {
-      "date_str": "04 Dec",
-      "symbol": "IREDA",
-      "company": "Indian Renewable Energy Development Ag",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date_str": "05 Dec",
-      "symbol": "KPIGREEN",
-      "company": "KPI Green Energy Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
-    {
-      "date_str": "05 Dec",
-      "symbol": "LATTEYS",
-      "company": "Latteys Industries Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date_str": "05 Dec",
-      "symbol": "PROZONER",
-      "company": "Prozone Realty Limited",
-      "purpose": "Buyback"
-    },
-    {
-      "date_str": "05 Dec",
-      "symbol": "RNBDENIMS",
-      "company": "R&B Denims Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date_str": "05 Dec",
-      "symbol": "STEAMHOUSE",
-      "company": "Steamhouse India Limited",
-      "purpose": "Other business matters"
-    },
-    {
+      "date": "2026-12-07",
       "date_str": "07 Dec",
       "symbol": "CAMLINFINE",
       "company": "Camlin Fine Sciences Limited",
       "purpose": "Fund Raising"
     },
     {
+      "date": "2026-12-07",
       "date_str": "07 Dec",
       "symbol": "FORTIS",
       "company": "Fortis Healthcare Limited",
       "purpose": "Fund Raising/Other business ma"
     },
     {
+      "date": "2026-12-07",
       "date_str": "07 Dec",
       "symbol": "HILTON",
       "company": "Hilton Metal Forging Limited",
       "purpose": "Fund Raising"
     },
     {
+      "date": "2026-12-07",
       "date_str": "07 Dec",
       "symbol": "MUFIN",
       "company": "Mufin Green Finance Limited",
       "purpose": "Fund Raising"
     },
     {
+      "date": "2026-12-07",
       "date_str": "07 Dec",
       "symbol": "TIPSFILMS",
       "company": "Tips Films Limited",
       "purpose": "Voluntary Delisting"
     },
     {
+      "date": "2026-12-08",
+      "date_str": "08 Dec",
+      "symbol": "CRYSTALCP",
+      "company": "Crystal Crop Protection Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-08",
+      "date_str": "08 Dec",
+      "symbol": "IXIGO",
+      "company": "Le Travenues Technology Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-08",
+      "date_str": "08 Dec",
+      "symbol": "UPL",
+      "company": "UPL Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-09",
       "date_str": "09 Dec",
       "symbol": "LEMERITE",
       "company": "Le Merite Exports Limited",
       "purpose": "Fund Raising/Other business ma"
+    },
+    {
+      "date": "2026-12-10",
+      "date_str": "10 Dec",
+      "symbol": "GALAXYSURF",
+      "company": "Galaxy Surfactants Limited",
+      "purpose": "Stock Split"
+    },
+    {
+      "date": "2026-12-10",
+      "date_str": "10 Dec",
+      "symbol": "NAVKARURB",
+      "company": "Navkar Urbanstructure Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-10",
+      "date_str": "10 Dec",
+      "symbol": "ORICONENT",
+      "company": "Oricon Enterprises Limited",
+      "purpose": "Buyback"
+    },
+    {
+      "date": "2026-12-11",
+      "date_str": "11 Dec",
+      "symbol": "PICCADIL",
+      "company": "Piccadily Agro Industries Limited",
+      "purpose": "Other business matters"
     }
   ]
 }
