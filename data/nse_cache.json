@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-07T03:01:30.935308Z",
+  "updated": "2026-12-07T13:04:16.543717Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "04-Dec-2026",
+    "date": "07-Dec-2026",
     "fii": {
-      "buy": 12452.48,
-      "sell": 12908.79,
-      "net": -456.31
+      "buy": 12305.21,
+      "sell": 11621.57,
+      "net": 683.64
     },
     "dii": {
-      "buy": 16147.01,
-      "sell": 15403.82,
-      "net": 743.19
+      "buy": 16205.41,
+      "sell": 12860.81,
+      "net": 3344.6
     },
-    "net_combined": 286.88
+    "net_combined": 4028.24
   },
   "corporate": [
     {
@@ -83,6 +83,13 @@
     {
       "date": "2026-12-11",
       "date_str": "11 Dec",
+      "symbol": "BANKINDIA",
+      "company": "Bank of India",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-11",
+      "date_str": "11 Dec",
       "symbol": "HEGRAPHITE",
       "company": "HEG Limited",
       "purpose": "Other business matters"
@@ -93,6 +100,13 @@
       "symbol": "PICCADIL",
       "company": "Piccadily Agro Industries Limited",
       "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-11",
+      "date_str": "11 Dec",
+      "symbol": "RMC",
+      "company": "RMC Switchgears Limited",
+      "purpose": "Fund Raising/Other business ma"
     },
     {
       "date": "2026-12-14",
