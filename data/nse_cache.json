@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-08T03:01:33.177099Z",
+  "updated": "2026-12-08T14:12:01.137642Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "07-Dec-2026",
+    "date": "08-Dec-2026",
     "fii": {
-      "buy": 12305.21,
-      "sell": 11621.57,
-      "net": 683.64
+      "buy": 18907.62,
+      "sell": 29138.01,
+      "net": -10230.39
     },
     "dii": {
-      "buy": 16205.41,
-      "sell": 12860.81,
-      "net": 3344.6
+      "buy": 30565.22,
+      "sell": 15685.82,
+      "net": 14879.4
     },
-    "net_combined": 4028.24
+    "net_combined": 4649.01
   },
   "corporate": [
     {
@@ -97,6 +97,27 @@
     {
       "date": "2026-12-11",
       "date_str": "11 Dec",
+      "symbol": "MIRZAINT",
+      "company": "Mirza International Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-11",
+      "date_str": "11 Dec",
+      "symbol": "NAVINFLUOR",
+      "company": "Navin Fluorine International Limited",
+      "purpose": "Stock Split"
+    },
+    {
+      "date": "2026-12-11",
+      "date_str": "11 Dec",
+      "symbol": "NIITMTS",
+      "company": "NIIT Learning Systems Limited",
+      "purpose": "Buyback"
+    },
+    {
+      "date": "2026-12-11",
+      "date_str": "11 Dec",
       "symbol": "PICCADIL",
       "company": "Piccadily Agro Industries Limited",
       "purpose": "Other business matters"
@@ -107,6 +128,20 @@
       "symbol": "RMC",
       "company": "RMC Switchgears Limited",
       "purpose": "Fund Raising/Other business ma"
+    },
+    {
+      "date": "2026-12-11",
+      "date_str": "11 Dec",
+      "symbol": "SUDARSHAN",
+      "company": "Sudarshan Pharma Industries Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-14",
+      "date_str": "14 Dec",
+      "symbol": "GLOBAL",
+      "company": "Global Education Limited",
+      "purpose": "Other business matters"
     },
     {
       "date": "2026-12-14",
