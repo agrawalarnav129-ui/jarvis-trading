@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T13:04:16.543717Z",
+  "updated": "2026-12-08T03:01:33.177099Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -17,27 +17,6 @@
     "net_combined": 4028.24
   },
   "corporate": [
-    {
-      "date": "2026-12-08",
-      "date_str": "08 Dec",
-      "symbol": "CRYSTALCP",
-      "company": "Crystal Crop Protection Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-08",
-      "date_str": "08 Dec",
-      "symbol": "IXIGO",
-      "company": "Le Travenues Technology Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-08",
-      "date_str": "08 Dec",
-      "symbol": "UPL",
-      "company": "UPL Limited",
-      "purpose": "Fund Raising"
-    },
     {
       "date": "2026-12-09",
       "date_str": "09 Dec",
@@ -62,6 +41,13 @@
     {
       "date": "2026-12-10",
       "date_str": "10 Dec",
+      "symbol": "AFSL",
+      "company": "Abans Financial Services Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-10",
+      "date_str": "10 Dec",
       "symbol": "GALAXYSURF",
       "company": "Galaxy Surfactants Limited",
       "purpose": "Stock Split"
@@ -79,6 +65,20 @@
       "symbol": "ORICONENT",
       "company": "Oricon Enterprises Limited",
       "purpose": "Buyback"
+    },
+    {
+      "date": "2026-12-10",
+      "date_str": "10 Dec",
+      "symbol": "PARIN",
+      "company": "Parin Enterprises Limited",
+      "purpose": "Bonus"
+    },
+    {
+      "date": "2026-12-10",
+      "date_str": "10 Dec",
+      "symbol": "VIKASLIFE",
+      "company": "Vikas Lifecare Limited",
+      "purpose": "Financial Results/Other busine"
     },
     {
       "date": "2026-12-11",
