@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T14:12:01.137642Z",
+  "updated": "2026-12-09T03:01:31.671719Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -17,27 +17,6 @@
     "net_combined": 4649.01
   },
   "corporate": [
-    {
-      "date": "2026-12-09",
-      "date_str": "09 Dec",
-      "symbol": "ANSALAPI",
-      "company": "Ansal Properties & Infrastructure Limi",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-09",
-      "date_str": "09 Dec",
-      "symbol": "DCBBANK",
-      "company": "DCB Bank Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-09",
-      "date_str": "09 Dec",
-      "symbol": "LEMERITE",
-      "company": "Le Merite Exports Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
     {
       "date": "2026-12-10",
       "date_str": "10 Dec",
