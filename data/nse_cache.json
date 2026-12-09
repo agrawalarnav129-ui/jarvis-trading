@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-09T03:01:31.671719Z",
+  "updated": "2026-12-09T16:23:24.196242Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "08-Dec-2026",
+    "date": "09-Dec-2026",
     "fii": {
-      "buy": 18907.62,
-      "sell": 29138.01,
-      "net": -10230.39
+      "buy": 21051.96,
+      "sell": 17639.73,
+      "net": 3412.23
     },
     "dii": {
-      "buy": 30565.22,
-      "sell": 15685.82,
-      "net": 14879.4
+      "buy": 14969.54,
+      "sell": 15623.98,
+      "net": -654.44
     },
-    "net_combined": 4649.01
+    "net_combined": 2757.79
   },
   "corporate": [
     {
@@ -36,6 +36,13 @@
       "date_str": "10 Dec",
       "symbol": "NAVKARURB",
       "company": "Navkar Urbanstructure Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-10",
+      "date_str": "10 Dec",
+      "symbol": "NDRINVIT",
+      "company": "NDR INVIT Trust",
       "purpose": "Other business matters"
     },
     {
@@ -128,6 +135,13 @@
       "symbol": "SHAH",
       "company": "Shah Metacorp Limited",
       "purpose": "Stock Split/Other business mat"
+    },
+    {
+      "date": "2026-12-17",
+      "date_str": "17 Dec",
+      "symbol": "STCINDIA",
+      "company": "The State Trading Corporation of India",
+      "purpose": "Other business matters"
     }
   ]
 }
