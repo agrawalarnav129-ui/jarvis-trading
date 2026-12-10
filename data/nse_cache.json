@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T16:23:24.196242Z",
+  "updated": "2026-12-10T03:01:29.290041Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -17,55 +17,6 @@
     "net_combined": 2757.79
   },
   "corporate": [
-    {
-      "date": "2026-12-10",
-      "date_str": "10 Dec",
-      "symbol": "AFSL",
-      "company": "Abans Financial Services Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-10",
-      "date_str": "10 Dec",
-      "symbol": "GALAXYSURF",
-      "company": "Galaxy Surfactants Limited",
-      "purpose": "Stock Split"
-    },
-    {
-      "date": "2026-12-10",
-      "date_str": "10 Dec",
-      "symbol": "NAVKARURB",
-      "company": "Navkar Urbanstructure Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-10",
-      "date_str": "10 Dec",
-      "symbol": "NDRINVIT",
-      "company": "NDR INVIT Trust",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-10",
-      "date_str": "10 Dec",
-      "symbol": "ORICONENT",
-      "company": "Oricon Enterprises Limited",
-      "purpose": "Buyback"
-    },
-    {
-      "date": "2026-12-10",
-      "date_str": "10 Dec",
-      "symbol": "PARIN",
-      "company": "Parin Enterprises Limited",
-      "purpose": "Bonus"
-    },
-    {
-      "date": "2026-12-10",
-      "date_str": "10 Dec",
-      "symbol": "VIKASLIFE",
-      "company": "Vikas Lifecare Limited",
-      "purpose": "Financial Results/Other busine"
-    },
     {
       "date": "2026-12-11",
       "date_str": "11 Dec",
@@ -121,6 +72,13 @@
       "symbol": "SUDARSHAN",
       "company": "Sudarshan Pharma Industries Limited",
       "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-12",
+      "date_str": "12 Dec",
+      "symbol": "PFOCUS",
+      "company": "Prime Focus Limited",
+      "purpose": "Bonus/Other business matters"
     },
     {
       "date": "2026-12-14",
