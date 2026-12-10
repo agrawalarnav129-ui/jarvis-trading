@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-10T03:01:29.290041Z",
+  "updated": "2026-12-10T17:57:52.980907Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "09-Dec-2026",
+    "date": "10-Dec-2026",
     "fii": {
-      "buy": 21051.96,
-      "sell": 17639.73,
-      "net": 3412.23
+      "buy": 19896.43,
+      "sell": 14910.87,
+      "net": 4985.56
     },
     "dii": {
-      "buy": 14969.54,
-      "sell": 15623.98,
-      "net": -654.44
+      "buy": 18962.28,
+      "sell": 15017.89,
+      "net": 3944.39
     },
-    "net_combined": 2757.79
+    "net_combined": 8929.95
   },
   "corporate": [
     {
@@ -93,6 +93,27 @@
       "symbol": "SHAH",
       "company": "Shah Metacorp Limited",
       "purpose": "Stock Split/Other business mat"
+    },
+    {
+      "date": "2026-12-15",
+      "date_str": "15 Dec",
+      "symbol": "CAMLINFINE",
+      "company": "Camlin Fine Sciences Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-15",
+      "date_str": "15 Dec",
+      "symbol": "GULFPETRO",
+      "company": "GP Petroleums Limited",
+      "purpose": "Fund Raising/Other business ma"
+    },
+    {
+      "date": "2026-12-16",
+      "date_str": "16 Dec",
+      "symbol": "SBC",
+      "company": "SBC Exports Limited",
+      "purpose": "Fund Raising"
     },
     {
       "date": "2026-12-17",
