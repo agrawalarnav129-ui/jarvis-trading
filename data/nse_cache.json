@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:57:52.980907Z",
+  "updated": "2026-12-11T03:01:32.907556Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -17,62 +17,6 @@
     "net_combined": 8929.95
   },
   "corporate": [
-    {
-      "date": "2026-12-11",
-      "date_str": "11 Dec",
-      "symbol": "BANKINDIA",
-      "company": "Bank of India",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-11",
-      "date_str": "11 Dec",
-      "symbol": "HEGRAPHITE",
-      "company": "HEG Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-11",
-      "date_str": "11 Dec",
-      "symbol": "MIRZAINT",
-      "company": "Mirza International Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-11",
-      "date_str": "11 Dec",
-      "symbol": "NAVINFLUOR",
-      "company": "Navin Fluorine International Limited",
-      "purpose": "Stock Split"
-    },
-    {
-      "date": "2026-12-11",
-      "date_str": "11 Dec",
-      "symbol": "NIITMTS",
-      "company": "NIIT Learning Systems Limited",
-      "purpose": "Buyback"
-    },
-    {
-      "date": "2026-12-11",
-      "date_str": "11 Dec",
-      "symbol": "PICCADIL",
-      "company": "Piccadily Agro Industries Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-11",
-      "date_str": "11 Dec",
-      "symbol": "RMC",
-      "company": "RMC Switchgears Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
-    {
-      "date": "2026-12-11",
-      "date_str": "11 Dec",
-      "symbol": "SUDARSHAN",
-      "company": "Sudarshan Pharma Industries Limited",
-      "purpose": "Other business matters"
-    },
     {
       "date": "2026-12-12",
       "date_str": "12 Dec",
