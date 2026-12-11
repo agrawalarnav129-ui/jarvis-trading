@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11T03:01:32.907556Z",
+  "updated": "2026-12-11T19:19:05.436893Z",
   "fii_dii": {
     "available": true,
-    "source": "NSE provisional",
+    "source": "NSE provisional (cached)",
     "date": "10-Dec-2026",
     "fii": {
       "buy": 19896.43,
@@ -18,49 +18,42 @@
   },
   "corporate": [
     {
-      "date": "2026-12-12",
       "date_str": "12 Dec",
       "symbol": "PFOCUS",
       "company": "Prime Focus Limited",
       "purpose": "Bonus/Other business matters"
     },
     {
-      "date": "2026-12-14",
       "date_str": "14 Dec",
       "symbol": "GLOBAL",
       "company": "Global Education Limited",
       "purpose": "Other business matters"
     },
     {
-      "date": "2026-12-14",
       "date_str": "14 Dec",
       "symbol": "SHAH",
       "company": "Shah Metacorp Limited",
       "purpose": "Stock Split/Other business mat"
     },
     {
-      "date": "2026-12-15",
       "date_str": "15 Dec",
       "symbol": "CAMLINFINE",
       "company": "Camlin Fine Sciences Limited",
       "purpose": "Fund Raising"
     },
     {
-      "date": "2026-12-15",
       "date_str": "15 Dec",
       "symbol": "GULFPETRO",
       "company": "GP Petroleums Limited",
       "purpose": "Fund Raising/Other business ma"
     },
     {
-      "date": "2026-12-16",
       "date_str": "16 Dec",
       "symbol": "SBC",
       "company": "SBC Exports Limited",
       "purpose": "Fund Raising"
     },
     {
-      "date": "2026-12-17",
       "date_str": "17 Dec",
       "symbol": "STCINDIA",
       "company": "The State Trading Corporation of India",
