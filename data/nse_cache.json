@@ -1,63 +1,105 @@
 {
-  "updated": "2026-12-11T19:19:05.436893Z",
+  "updated": "2026-12-12T03:01:09.636497Z",
   "fii_dii": {
     "available": true,
-    "source": "NSE provisional (cached)",
-    "date": "10-Dec-2026",
+    "source": "NSE provisional",
+    "date": "11-Dec-2026",
     "fii": {
-      "buy": 19896.43,
-      "sell": 14910.87,
-      "net": 4985.56
+      "buy": 13120.61,
+      "sell": 13565.06,
+      "net": -444.45
     },
     "dii": {
-      "buy": 18962.28,
-      "sell": 15017.89,
-      "net": 3944.39
+      "buy": 15314.1,
+      "sell": 14041.78,
+      "net": 1272.32
     },
-    "net_combined": 8929.95
+    "net_combined": 827.87
   },
   "corporate": [
     {
-      "date_str": "12 Dec",
-      "symbol": "PFOCUS",
-      "company": "Prime Focus Limited",
-      "purpose": "Bonus/Other business matters"
-    },
-    {
+      "date": "2026-12-14",
       "date_str": "14 Dec",
       "symbol": "GLOBAL",
       "company": "Global Education Limited",
       "purpose": "Other business matters"
     },
     {
+      "date": "2026-12-14",
       "date_str": "14 Dec",
       "symbol": "SHAH",
       "company": "Shah Metacorp Limited",
       "purpose": "Stock Split/Other business mat"
     },
     {
+      "date": "2026-12-15",
       "date_str": "15 Dec",
       "symbol": "CAMLINFINE",
       "company": "Camlin Fine Sciences Limited",
       "purpose": "Fund Raising"
     },
     {
+      "date": "2026-12-15",
       "date_str": "15 Dec",
       "symbol": "GULFPETRO",
       "company": "GP Petroleums Limited",
       "purpose": "Fund Raising/Other business ma"
     },
     {
+      "date": "2026-12-15",
+      "date_str": "15 Dec",
+      "symbol": "KRISHIVAL",
+      "company": "Krishival Foods Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-16",
+      "date_str": "16 Dec",
+      "symbol": "ANSALAPI",
+      "company": "Ansal Properties & Infrastructure Limi",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-16",
+      "date_str": "16 Dec",
+      "symbol": "GAIL",
+      "company": "GAIL (India) Limited",
+      "purpose": "Dividend/Other business matter"
+    },
+    {
+      "date": "2026-12-16",
+      "date_str": "16 Dec",
+      "symbol": "ORCHPHARMA",
+      "company": "Orchid Pharma Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-16",
       "date_str": "16 Dec",
       "symbol": "SBC",
       "company": "SBC Exports Limited",
       "purpose": "Fund Raising"
     },
     {
+      "date": "2026-12-16",
+      "date_str": "16 Dec",
+      "symbol": "TNTELE",
+      "company": "Tamilnadu Telecommunication Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-17",
       "date_str": "17 Dec",
       "symbol": "STCINDIA",
       "company": "The State Trading Corporation of India",
       "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-22",
+      "date_str": "22 Dec",
+      "symbol": "CANFINHOME",
+      "company": "Can Fin Homes Limited",
+      "purpose": "Dividend"
     }
   ]
 }
