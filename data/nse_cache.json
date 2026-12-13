@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T03:01:09.636497Z",
+  "updated": "2026-12-13T03:01:02.577358Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -93,6 +93,13 @@
       "symbol": "STCINDIA",
       "company": "The State Trading Corporation of India",
       "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-19",
+      "date_str": "19 Dec",
+      "symbol": "KOTAKBANK",
+      "company": "Kotak Mahindra Bank Limited",
+      "purpose": "Fund Raising"
     },
     {
       "date": "2026-12-22",
