@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T03:01:02.577358Z",
+  "updated": "2026-12-14T03:01:31.897441Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -17,20 +17,6 @@
     "net_combined": 827.87
   },
   "corporate": [
-    {
-      "date": "2026-12-14",
-      "date_str": "14 Dec",
-      "symbol": "GLOBAL",
-      "company": "Global Education Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-14",
-      "date_str": "14 Dec",
-      "symbol": "SHAH",
-      "company": "Shah Metacorp Limited",
-      "purpose": "Stock Split/Other business mat"
-    },
     {
       "date": "2026-12-15",
       "date_str": "15 Dec",
@@ -72,6 +58,13 @@
       "symbol": "ORCHPHARMA",
       "company": "Orchid Pharma Limited",
       "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-16",
+      "date_str": "16 Dec",
+      "symbol": "PATANJALI",
+      "company": "Patanjali Foods Limited",
+      "purpose": "Buyback"
     },
     {
       "date": "2026-12-16",
