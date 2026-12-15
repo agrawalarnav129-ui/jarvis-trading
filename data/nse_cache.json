@@ -1,78 +1,22 @@
 {
-  "updated": "2026-12-15T03:01:39.708538Z",
+  "updated": "2026-12-15T22:54:49.061339Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "14-Dec-2026",
+    "date": "15-Dec-2026",
     "fii": {
-      "buy": 15806.22,
-      "sell": 14064.23,
-      "net": 1741.99
+      "buy": 16772.64,
+      "sell": 15704.44,
+      "net": 1068.2
     },
     "dii": {
-      "buy": 14303.37,
-      "sell": 13491.04,
-      "net": 812.33
+      "buy": 11557.6,
+      "sell": 14033.55,
+      "net": -2475.95
     },
-    "net_combined": 2554.32
+    "net_combined": -1407.75
   },
   "corporate": [
-    {
-      "date": "2026-12-16",
-      "date_str": "16 Dec",
-      "symbol": "ANSALAPI",
-      "company": "Ansal Properties & Infrastructure Limi",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-16",
-      "date_str": "16 Dec",
-      "symbol": "GAIL",
-      "company": "GAIL (India) Limited",
-      "purpose": "Dividend/Other business matter"
-    },
-    {
-      "date": "2026-12-16",
-      "date_str": "16 Dec",
-      "symbol": "ORCHPHARMA",
-      "company": "Orchid Pharma Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-16",
-      "date_str": "16 Dec",
-      "symbol": "OSIAHYPER",
-      "company": "Osia Hyper Retail Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-16",
-      "date_str": "16 Dec",
-      "symbol": "OSIAHYPER",
-      "company": "Osia Hyper Retail Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-16",
-      "date_str": "16 Dec",
-      "symbol": "PATANJALI",
-      "company": "Patanjali Foods Limited",
-      "purpose": "Buyback"
-    },
-    {
-      "date": "2026-12-16",
-      "date_str": "16 Dec",
-      "symbol": "SBC",
-      "company": "SBC Exports Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-16",
-      "date_str": "16 Dec",
-      "symbol": "TNTELE",
-      "company": "Tamilnadu Telecommunication Limited",
-      "purpose": "Other business matters"
-    },
     {
       "date": "2026-12-17",
       "date_str": "17 Dec",
@@ -102,11 +46,46 @@
       "purpose": "Other business matters"
     },
     {
+      "date": "2026-12-18",
+      "date_str": "18 Dec",
+      "symbol": "ANSALAPI",
+      "company": "Ansal Properties & Infrastructure Limi",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-18",
+      "date_str": "18 Dec",
+      "symbol": "INA",
+      "company": "Insolation Energy Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-18",
+      "date_str": "18 Dec",
+      "symbol": "JUNIPER",
+      "company": "Juniper Hotels Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-18",
+      "date_str": "18 Dec",
+      "symbol": "RUSTOMJEE",
+      "company": "Keystone Realtors Limited",
+      "purpose": "Fund Raising/Other business ma"
+    },
+    {
       "date": "2026-12-19",
       "date_str": "19 Dec",
       "symbol": "KOTAKBANK",
       "company": "Kotak Mahindra Bank Limited",
       "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-21",
+      "date_str": "21 Dec",
+      "symbol": "ARCOTECH",
+      "company": "Arcotech Limited",
+      "purpose": "Fund Raising/Other business ma"
     },
     {
       "date": "2026-12-21",
