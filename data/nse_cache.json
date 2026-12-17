@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T14:11:21.890578Z",
+  "updated": "2026-12-17T03:01:12.220406Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -17,34 +17,6 @@
     "net_combined": 1558.05
   },
   "corporate": [
-    {
-      "date": "2026-12-17",
-      "date_str": "17 Dec",
-      "symbol": "BPL",
-      "company": "BPL Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-17",
-      "date_str": "17 Dec",
-      "symbol": "BPL",
-      "company": "BPL Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-17",
-      "date_str": "17 Dec",
-      "symbol": "ONELIFECAP",
-      "company": "Onelife Capital Advisors Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
-    {
-      "date": "2026-12-17",
-      "date_str": "17 Dec",
-      "symbol": "STCINDIA",
-      "company": "The State Trading Corporation of India",
-      "purpose": "Other business matters"
-    },
     {
       "date": "2026-12-18",
       "date_str": "18 Dec",
@@ -156,6 +128,13 @@
       "symbol": "SWARA",
       "company": "Swara Baby Products Limited",
       "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-23",
+      "date_str": "23 Dec",
+      "symbol": "VINEETLAB",
+      "company": "Vineet Laboratories Limited",
+      "purpose": "Fund Raising/Other business ma"
     }
   ]
 }
