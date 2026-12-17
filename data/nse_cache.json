@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:01:12.220406Z",
+  "updated": "2026-12-17T09:37:05.923643Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -111,8 +111,22 @@
     {
       "date": "2026-12-22",
       "date_str": "22 Dec",
+      "symbol": "BLS",
+      "company": "BLS International Services Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-22",
+      "date_str": "22 Dec",
       "symbol": "CANFINHOME",
       "company": "Can Fin Homes Limited",
+      "purpose": "Dividend"
+    },
+    {
+      "date": "2026-12-23",
+      "date_str": "23 Dec",
+      "symbol": "IOC",
+      "company": "Indian Oil Corporation Limited",
       "purpose": "Dividend"
     },
     {
