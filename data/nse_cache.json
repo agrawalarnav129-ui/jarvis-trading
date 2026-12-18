@@ -1,50 +1,22 @@
 {
-  "updated": "2026-12-17T09:37:05.923643Z",
+  "updated": "2026-12-18T03:01:16.333629Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "16-Dec-2026",
+    "date": "17-Dec-2026",
     "fii": {
-      "buy": 15165.96,
-      "sell": 13181.55,
-      "net": 1984.41
+      "buy": 14220.8,
+      "sell": 12748.14,
+      "net": 1472.66
     },
     "dii": {
-      "buy": 16890.94,
-      "sell": 17317.3,
-      "net": -426.36
+      "buy": 15790.01,
+      "sell": 14439.52,
+      "net": 1350.49
     },
-    "net_combined": 1558.05
+    "net_combined": 2823.15
   },
   "corporate": [
-    {
-      "date": "2026-12-18",
-      "date_str": "18 Dec",
-      "symbol": "ANSALAPI",
-      "company": "Ansal Properties & Infrastructure Limi",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-18",
-      "date_str": "18 Dec",
-      "symbol": "INA",
-      "company": "Insolation Energy Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-18",
-      "date_str": "18 Dec",
-      "symbol": "JUNIPER",
-      "company": "Juniper Hotels Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-18",
-      "date_str": "18 Dec",
-      "symbol": "RUSTOMJEE",
-      "company": "Keystone Realtors Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
     {
       "date": "2026-12-19",
       "date_str": "19 Dec",
@@ -121,6 +93,20 @@
       "symbol": "CANFINHOME",
       "company": "Can Fin Homes Limited",
       "purpose": "Dividend"
+    },
+    {
+      "date": "2026-12-22",
+      "date_str": "22 Dec",
+      "symbol": "PARKHOSPS",
+      "company": "Park Medi World Limited",
+      "purpose": "Fund Raising/Other business ma"
+    },
+    {
+      "date": "2026-12-22",
+      "date_str": "22 Dec",
+      "symbol": "VAML",
+      "company": "Vedanta Aluminium Metal Limited",
+      "purpose": "Buyback"
     },
     {
       "date": "2026-12-23",
