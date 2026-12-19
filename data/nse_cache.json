@@ -1,50 +1,22 @@
 {
-  "updated": "2026-12-18T09:24:41.255060Z",
+  "updated": "2026-12-19T03:00:55.493727Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "17-Dec-2026",
+    "date": "18-Dec-2026",
     "fii": {
-      "buy": 14220.8,
-      "sell": 12748.14,
-      "net": 1472.66
+      "buy": 34773.36,
+      "sell": 30647.19,
+      "net": 4126.17
     },
     "dii": {
-      "buy": 15790.01,
-      "sell": 14439.52,
-      "net": 1350.49
+      "buy": 22763.41,
+      "sell": 22914.2,
+      "net": -150.79
     },
-    "net_combined": 2823.15
+    "net_combined": 3975.38
   },
   "corporate": [
-    {
-      "date": "2026-12-19",
-      "date_str": "19 Dec",
-      "symbol": "CUBEXTUB",
-      "company": "Cubex Tubings Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-19",
-      "date_str": "19 Dec",
-      "symbol": "KOTAKBANK",
-      "company": "Kotak Mahindra Bank Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-19",
-      "date_str": "19 Dec",
-      "symbol": "NAGAFERT",
-      "company": "Nagarjuna Fertilizers and Chemicals Li",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-19",
-      "date_str": "19 Dec",
-      "symbol": "SUPREMEINF",
-      "company": "Supreme Infrastructure India Limited",
-      "purpose": "Other business matters"
-    },
     {
       "date": "2026-12-21",
       "date_str": "21 Dec",
@@ -111,9 +83,37 @@
     {
       "date": "2026-12-23",
       "date_str": "23 Dec",
+      "symbol": "AEROFLEX",
+      "company": "Aeroflex Industries Limited",
+      "purpose": "Fund Raising/Other business ma"
+    },
+    {
+      "date": "2026-12-23",
+      "date_str": "23 Dec",
+      "symbol": "ANSALAPI",
+      "company": "Ansal Properties & Infrastructure Limi",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-23",
+      "date_str": "23 Dec",
+      "symbol": "INTEGRIS",
+      "company": "Integris Medtech Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-23",
+      "date_str": "23 Dec",
       "symbol": "IOC",
       "company": "Indian Oil Corporation Limited",
       "purpose": "Dividend"
+    },
+    {
+      "date": "2026-12-23",
+      "date_str": "23 Dec",
+      "symbol": "SAMBHV",
+      "company": "Sambhv Steel Tubes Limited",
+      "purpose": "Fund Raising"
     },
     {
       "date": "2026-12-23",
@@ -135,6 +135,13 @@
       "symbol": "VINEETLAB",
       "company": "Vineet Laboratories Limited",
       "purpose": "Fund Raising/Other business ma"
+    },
+    {
+      "date": "2026-12-24",
+      "date_str": "24 Dec",
+      "symbol": "MATANGI",
+      "company": "Matangi Rubber Limited",
+      "purpose": "Financial Results"
     }
   ]
 }
