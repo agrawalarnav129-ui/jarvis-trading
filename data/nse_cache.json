@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T03:00:55.493727Z",
+  "updated": "2026-12-20T03:00:57.422564Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -97,6 +97,13 @@
     {
       "date": "2026-12-23",
       "date_str": "23 Dec",
+      "symbol": "FCL",
+      "company": "Fineotex Chemical Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-23",
+      "date_str": "23 Dec",
       "symbol": "INTEGRIS",
       "company": "Integris Medtech Limited",
       "purpose": "Financial Results"
@@ -107,6 +114,13 @@
       "symbol": "IOC",
       "company": "Indian Oil Corporation Limited",
       "purpose": "Dividend"
+    },
+    {
+      "date": "2026-12-23",
+      "date_str": "23 Dec",
+      "symbol": "NECCLTD",
+      "company": "North Eastern Carrying Corporation Lim",
+      "purpose": "Bonus/Other business matters"
     },
     {
       "date": "2026-12-23",
