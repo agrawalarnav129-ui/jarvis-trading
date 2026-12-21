@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T03:00:57.422564Z",
+  "updated": "2026-12-21T03:01:38.985866Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -17,41 +17,6 @@
     "net_combined": 3975.38
   },
   "corporate": [
-    {
-      "date": "2026-12-21",
-      "date_str": "21 Dec",
-      "symbol": "ARCOTECH",
-      "company": "Arcotech Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
-    {
-      "date": "2026-12-21",
-      "date_str": "21 Dec",
-      "symbol": "GRADIENTE",
-      "company": "Gradiente Infotainment Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
-    {
-      "date": "2026-12-21",
-      "date_str": "21 Dec",
-      "symbol": "MEDICAMEQ",
-      "company": "Medicamen Biotech Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-21",
-      "date_str": "21 Dec",
-      "symbol": "NAVKARURB",
-      "company": "Navkar Urbanstructure Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-21",
-      "date_str": "21 Dec",
-      "symbol": "TRAVELPLUS",
-      "company": "Travelstack Tech Limited",
-      "purpose": "Financial Results"
-    },
     {
       "date": "2026-12-22",
       "date_str": "22 Dec",
@@ -156,6 +121,20 @@
       "symbol": "MATANGI",
       "company": "Matangi Rubber Limited",
       "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-30",
+      "date_str": "30 Dec",
+      "symbol": "MILEGEARS",
+      "company": "Milestone Gears Limited",
+      "purpose": "Financial Results/Other busine"
+    },
+    {
+      "date": "2027-01-04",
+      "date_str": "04 Jan",
+      "symbol": "PATANJALI",
+      "company": "Patanjali Foods Limited",
+      "purpose": "Buyback"
     }
   ]
 }
