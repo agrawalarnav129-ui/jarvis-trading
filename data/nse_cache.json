@@ -1,50 +1,22 @@
 {
-  "updated": "2026-12-21T10:22:56.317544Z",
+  "updated": "2026-12-22T03:01:21.560946Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "18-Dec-2026",
+    "date": "21-Dec-2026",
     "fii": {
-      "buy": 34773.36,
-      "sell": 30647.19,
-      "net": 4126.17
+      "buy": 13769.35,
+      "sell": 23199.02,
+      "net": -9429.67
     },
     "dii": {
-      "buy": 22763.41,
-      "sell": 22914.2,
-      "net": -150.79
+      "buy": 21493.93,
+      "sell": 13839.29,
+      "net": 7654.64
     },
-    "net_combined": 3975.38
+    "net_combined": -1775.03
   },
   "corporate": [
-    {
-      "date": "2026-12-22",
-      "date_str": "22 Dec",
-      "symbol": "BLS",
-      "company": "BLS International Services Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-22",
-      "date_str": "22 Dec",
-      "symbol": "CANFINHOME",
-      "company": "Can Fin Homes Limited",
-      "purpose": "Dividend"
-    },
-    {
-      "date": "2026-12-22",
-      "date_str": "22 Dec",
-      "symbol": "PARKHOSPS",
-      "company": "Park Medi World Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
-    {
-      "date": "2026-12-22",
-      "date_str": "22 Dec",
-      "symbol": "VAML",
-      "company": "Vedanta Aluminium Metal Limited",
-      "purpose": "Buyback"
-    },
     {
       "date": "2026-12-23",
       "date_str": "23 Dec",
@@ -118,6 +90,13 @@
     {
       "date": "2026-12-24",
       "date_str": "24 Dec",
+      "symbol": "BEDMUTHA",
+      "company": "Bedmutha Industries Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-24",
+      "date_str": "24 Dec",
       "symbol": "IRCON",
       "company": "Ircon International Limited",
       "purpose": "Dividend"
@@ -128,6 +107,41 @@
       "symbol": "MATANGI",
       "company": "Matangi Rubber Limited",
       "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-24",
+      "date_str": "24 Dec",
+      "symbol": "RVNL",
+      "company": "Rail Vikas Nigam Limited",
+      "purpose": "Dividend"
+    },
+    {
+      "date": "2026-12-24",
+      "date_str": "24 Dec",
+      "symbol": "SPANDANA",
+      "company": "Spandana Sphoorty Financial Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-24",
+      "date_str": "24 Dec",
+      "symbol": "SUDARSCHEM",
+      "company": "Sudarshan Chemical Industries Limited",
+      "purpose": "Buyback"
+    },
+    {
+      "date": "2026-12-28",
+      "date_str": "28 Dec",
+      "symbol": "IRCTC",
+      "company": "Indian Railway Catering And Tourism Co",
+      "purpose": "Dividend"
+    },
+    {
+      "date": "2026-12-28",
+      "date_str": "28 Dec",
+      "symbol": "SILGO",
+      "company": "Silgo Retail Limited",
+      "purpose": "Other business matters"
     },
     {
       "date": "2026-12-30",
