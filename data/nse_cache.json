@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T03:01:21.560946Z",
+  "updated": "2026-12-22T10:01:07.890145Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -132,6 +132,13 @@
     {
       "date": "2026-12-28",
       "date_str": "28 Dec",
+      "symbol": "HIMATSEIDE",
+      "company": "Himatsingka Seide Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2026-12-28",
+      "date_str": "28 Dec",
       "symbol": "IRCTC",
       "company": "Indian Railway Catering And Tourism Co",
       "purpose": "Dividend"
@@ -144,18 +151,11 @@
       "purpose": "Other business matters"
     },
     {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "MILEGEARS",
-      "company": "Milestone Gears Limited",
-      "purpose": "Financial Results/Other busine"
-    },
-    {
-      "date": "2027-01-04",
-      "date_str": "04 Jan",
-      "symbol": "PATANJALI",
-      "company": "Patanjali Foods Limited",
-      "purpose": "Buyback"
+      "date": "2026-12-28",
+      "date_str": "28 Dec",
+      "symbol": "VIVIMEDLAB",
+      "company": "Vivimed Labs Limited",
+      "purpose": "Financial Results"
     }
   ]
 }
