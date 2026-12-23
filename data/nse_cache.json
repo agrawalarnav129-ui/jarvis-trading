@@ -1,92 +1,22 @@
 {
-  "updated": "2026-12-22T10:01:07.890145Z",
+  "updated": "2026-12-23T03:01:37.060980Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "21-Dec-2026",
+    "date": "22-Dec-2026",
     "fii": {
-      "buy": 13769.35,
-      "sell": 23199.02,
-      "net": -9429.67
+      "buy": 11542.58,
+      "sell": 14076.89,
+      "net": -2534.31
     },
     "dii": {
-      "buy": 21493.93,
-      "sell": 13839.29,
-      "net": 7654.64
+      "buy": 15436.64,
+      "sell": 12105.2,
+      "net": 3331.44
     },
-    "net_combined": -1775.03
+    "net_combined": 797.13
   },
   "corporate": [
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "AEROFLEX",
-      "company": "Aeroflex Industries Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "ANSALAPI",
-      "company": "Ansal Properties & Infrastructure Limi",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "FCL",
-      "company": "Fineotex Chemical Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "INTEGRIS",
-      "company": "Integris Medtech Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "IOC",
-      "company": "Indian Oil Corporation Limited",
-      "purpose": "Dividend"
-    },
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "NECCLTD",
-      "company": "North Eastern Carrying Corporation Lim",
-      "purpose": "Bonus/Other business matters"
-    },
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "SAMBHV",
-      "company": "Sambhv Steel Tubes Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "SHUKRAMED",
-      "company": "Shukra Medtech Limited",
-      "purpose": "Dividend/Bonus/Other business "
-    },
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "SWARA",
-      "company": "Swara Baby Products Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-23",
-      "date_str": "23 Dec",
-      "symbol": "VINEETLAB",
-      "company": "Vineet Laboratories Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
     {
       "date": "2026-12-24",
       "date_str": "24 Dec",
@@ -130,6 +60,27 @@
       "purpose": "Buyback"
     },
     {
+      "date": "2026-12-25",
+      "date_str": "25 Dec",
+      "symbol": "BFUTILITIE",
+      "company": "BF Utilities Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-25",
+      "date_str": "25 Dec",
+      "symbol": "BFUTILITIE",
+      "company": "BF Utilities Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-25",
+      "date_str": "25 Dec",
+      "symbol": "MEHTAHITEC",
+      "company": "Mehta Hitech Industries Limited",
+      "purpose": "Financial Results/Other busine"
+    },
+    {
       "date": "2026-12-28",
       "date_str": "28 Dec",
       "symbol": "HIMATSEIDE",
@@ -155,6 +106,55 @@
       "date_str": "28 Dec",
       "symbol": "VIVIMEDLAB",
       "company": "Vivimed Labs Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-30",
+      "date_str": "30 Dec",
+      "symbol": "MILEGEARS",
+      "company": "Milestone Gears Limited",
+      "purpose": "Financial Results/Other busine"
+    },
+    {
+      "date": "2026-12-30",
+      "date_str": "30 Dec",
+      "symbol": "MMP",
+      "company": "MMP Industries Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-30",
+      "date_str": "30 Dec",
+      "symbol": "TECILCHEM",
+      "company": "TECIL Chemicals and Hydro Power Limite",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2027-01-04",
+      "date_str": "04 Jan",
+      "symbol": "PATANJALI",
+      "company": "Patanjali Foods Limited",
+      "purpose": "Buyback"
+    },
+    {
+      "date": "2027-01-07",
+      "date_str": "07 Jan",
+      "symbol": "PRISMOYO",
+      "company": "Oravel Stays Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-12",
+      "date_str": "12 Jan",
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "purpose": "Financial Results/Dividend"
+    },
+    {
+      "date": "2027-01-13",
+      "date_str": "13 Jan",
+      "symbol": "INFY",
+      "company": "Infosys Limited",
       "purpose": "Financial Results"
     }
   ]
