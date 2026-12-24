@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:01:22.108163Z",
+  "updated": "2026-12-24T10:06:15.524121Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -146,15 +146,15 @@
     {
       "date": "2027-01-13",
       "date_str": "13 Jan",
-      "symbol": "INFY",
-      "company": "Infosys Limited",
+      "symbol": "ICICILIFE",
+      "company": "ICICI Life Insurance Limited",
       "purpose": "Financial Results"
     },
     {
       "date": "2027-01-13",
       "date_str": "13 Jan",
-      "symbol": "TATATECH",
-      "company": "Tata Technologies Limited",
+      "symbol": "INFY",
+      "company": "Infosys Limited",
       "purpose": "Financial Results"
     }
   ]
