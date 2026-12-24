@@ -1,64 +1,22 @@
 {
-  "updated": "2026-12-23T09:48:21.092649Z",
+  "updated": "2026-12-24T03:01:22.108163Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "22-Dec-2026",
+    "date": "23-Dec-2026",
     "fii": {
-      "buy": 11542.58,
-      "sell": 14076.89,
-      "net": -2534.31
+      "buy": 10367.89,
+      "sell": 10353.56,
+      "net": 14.33
     },
     "dii": {
-      "buy": 15436.64,
-      "sell": 12105.2,
-      "net": 3331.44
+      "buy": 12905.22,
+      "sell": 12744.72,
+      "net": 160.5
     },
-    "net_combined": 797.13
+    "net_combined": 174.83
   },
   "corporate": [
-    {
-      "date": "2026-12-24",
-      "date_str": "24 Dec",
-      "symbol": "BEDMUTHA",
-      "company": "Bedmutha Industries Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-24",
-      "date_str": "24 Dec",
-      "symbol": "IRCON",
-      "company": "Ircon International Limited",
-      "purpose": "Dividend"
-    },
-    {
-      "date": "2026-12-24",
-      "date_str": "24 Dec",
-      "symbol": "MATANGI",
-      "company": "Matangi Rubber Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-24",
-      "date_str": "24 Dec",
-      "symbol": "RVNL",
-      "company": "Rail Vikas Nigam Limited",
-      "purpose": "Dividend"
-    },
-    {
-      "date": "2026-12-24",
-      "date_str": "24 Dec",
-      "symbol": "SPANDANA",
-      "company": "Spandana Sphoorty Financial Limited",
-      "purpose": "Fund Raising"
-    },
-    {
-      "date": "2026-12-24",
-      "date_str": "24 Dec",
-      "symbol": "SUDARSCHEM",
-      "company": "Sudarshan Chemical Industries Limited",
-      "purpose": "Buyback"
-    },
     {
       "date": "2026-12-25",
       "date_str": "25 Dec",
@@ -79,6 +37,13 @@
       "symbol": "MEHTAHITEC",
       "company": "Mehta Hitech Industries Limited",
       "purpose": "Financial Results/Other busine"
+    },
+    {
+      "date": "2026-12-26",
+      "date_str": "26 Dec",
+      "symbol": "NEUEON",
+      "company": "Neueon Corporation Limited",
+      "purpose": "Other business matters"
     },
     {
       "date": "2026-12-28",
@@ -144,6 +109,20 @@
       "purpose": "Financial Results"
     },
     {
+      "date": "2027-01-11",
+      "date_str": "11 Jan",
+      "symbol": "KOHINOOR",
+      "company": "Kohinoor Foods Limited",
+      "purpose": "Fund Raising/Other business ma"
+    },
+    {
+      "date": "2027-01-12",
+      "date_str": "12 Jan",
+      "symbol": "GMBREW",
+      "company": "GM Breweries Limited",
+      "purpose": "Financial Results"
+    },
+    {
       "date": "2027-01-12",
       "date_str": "12 Jan",
       "symbol": "HCLTECH",
@@ -151,10 +130,31 @@
       "purpose": "Financial Results/Dividend"
     },
     {
+      "date": "2027-01-12",
+      "date_str": "12 Jan",
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Limited",
+      "purpose": "Financial Results/Dividend"
+    },
+    {
+      "date": "2027-01-13",
+      "date_str": "13 Jan",
+      "symbol": "ICICIGI",
+      "company": "ICICI Lombard General Insurance Compan",
+      "purpose": "Financial Results"
+    },
+    {
       "date": "2027-01-13",
       "date_str": "13 Jan",
       "symbol": "INFY",
       "company": "Infosys Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-13",
+      "date_str": "13 Jan",
+      "symbol": "TATATECH",
+      "company": "Tata Technologies Limited",
       "purpose": "Financial Results"
     }
   ]
