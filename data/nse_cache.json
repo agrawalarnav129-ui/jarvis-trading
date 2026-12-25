@@ -1,43 +1,22 @@
 {
-  "updated": "2026-12-24T10:06:15.524121Z",
+  "updated": "2026-12-25T03:00:58.441742Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "23-Dec-2026",
+    "date": "24-Dec-2026",
     "fii": {
-      "buy": 10367.89,
-      "sell": 10353.56,
-      "net": 14.33
+      "buy": 7177.25,
+      "sell": 9032.4,
+      "net": -1855.15
     },
     "dii": {
-      "buy": 12905.22,
-      "sell": 12744.72,
-      "net": 160.5
+      "buy": 14492.91,
+      "sell": 12281.71,
+      "net": 2211.2
     },
-    "net_combined": 174.83
+    "net_combined": 356.05
   },
   "corporate": [
-    {
-      "date": "2026-12-25",
-      "date_str": "25 Dec",
-      "symbol": "BFUTILITIE",
-      "company": "BF Utilities Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-25",
-      "date_str": "25 Dec",
-      "symbol": "BFUTILITIE",
-      "company": "BF Utilities Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-25",
-      "date_str": "25 Dec",
-      "symbol": "MEHTAHITEC",
-      "company": "Mehta Hitech Industries Limited",
-      "purpose": "Financial Results/Other busine"
-    },
     {
       "date": "2026-12-26",
       "date_str": "26 Dec",
@@ -90,9 +69,37 @@
     {
       "date": "2026-12-30",
       "date_str": "30 Dec",
+      "symbol": "MONEYBOXX",
+      "company": "Moneyboxx Finance Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-30",
+      "date_str": "30 Dec",
+      "symbol": "SUPREMEINF",
+      "company": "Supreme Infrastructure India Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-30",
+      "date_str": "30 Dec",
       "symbol": "TECILCHEM",
       "company": "TECIL Chemicals and Hydro Power Limite",
       "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-30",
+      "date_str": "30 Dec",
+      "symbol": "UJINPHARMA",
+      "company": "Ujin Pharma Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-31",
+      "date_str": "31 Dec",
+      "symbol": "SRGHFL",
+      "company": "SRG Housing Finance Limited",
+      "purpose": "Financial Results"
     },
     {
       "date": "2027-01-04",
@@ -106,6 +113,13 @@
       "date_str": "07 Jan",
       "symbol": "PRISMOYO",
       "company": "Oravel Stays Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-11",
+      "date_str": "11 Jan",
+      "symbol": "CRAMC",
+      "company": "Canara Robeco Asset Management Company",
       "purpose": "Financial Results"
     },
     {
@@ -141,20 +155,6 @@
       "date_str": "13 Jan",
       "symbol": "ICICIGI",
       "company": "ICICI Lombard General Insurance Compan",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2027-01-13",
-      "date_str": "13 Jan",
-      "symbol": "ICICILIFE",
-      "company": "ICICI Life Insurance Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2027-01-13",
-      "date_str": "13 Jan",
-      "symbol": "INFY",
-      "company": "Infosys Limited",
       "purpose": "Financial Results"
     }
   ]
