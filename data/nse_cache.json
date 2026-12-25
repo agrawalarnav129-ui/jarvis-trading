@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T03:00:58.441742Z",
+  "updated": "2026-12-25T10:13:19.705307Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -72,6 +72,13 @@
       "symbol": "MONEYBOXX",
       "company": "Moneyboxx Finance Limited",
       "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-30",
+      "date_str": "30 Dec",
+      "symbol": "MONOMARK",
+      "company": "Monomark Engineering (India) Limited",
+      "purpose": "Financial Results"
     },
     {
       "date": "2026-12-30",
@@ -149,13 +156,6 @@
       "symbol": "TCS",
       "company": "Tata Consultancy Services Limited",
       "purpose": "Financial Results/Dividend"
-    },
-    {
-      "date": "2027-01-13",
-      "date_str": "13 Jan",
-      "symbol": "ICICIGI",
-      "company": "ICICI Lombard General Insurance Compan",
-      "purpose": "Financial Results"
     }
   ]
 }
