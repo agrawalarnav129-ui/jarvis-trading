@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:13:19.705307Z",
+  "updated": "2026-12-26T03:00:52.752504Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -17,13 +17,6 @@
     "net_combined": 356.05
   },
   "corporate": [
-    {
-      "date": "2026-12-26",
-      "date_str": "26 Dec",
-      "symbol": "NEUEON",
-      "company": "Neueon Corporation Limited",
-      "purpose": "Other business matters"
-    },
     {
       "date": "2026-12-28",
       "date_str": "28 Dec",
@@ -51,6 +44,13 @@
       "symbol": "VIVIMEDLAB",
       "company": "Vivimed Labs Limited",
       "purpose": "Financial Results"
+    },
+    {
+      "date": "2026-12-29",
+      "date_str": "29 Dec",
+      "symbol": "GTECJAINX",
+      "company": "G-TEC JAINX EDUCATION LIMITED",
+      "purpose": "Other business matters"
     },
     {
       "date": "2026-12-30",
