@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:00:52.752504Z",
+  "updated": "2026-12-27T03:00:54.402042Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -50,6 +50,13 @@
       "date_str": "29 Dec",
       "symbol": "GTECJAINX",
       "company": "G-TEC JAINX EDUCATION LIMITED",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2026-12-30",
+      "date_str": "30 Dec",
+      "symbol": "GOODLUCK",
+      "company": "Goodluck India Limited",
       "purpose": "Other business matters"
     },
     {
@@ -148,13 +155,6 @@
       "date_str": "12 Jan",
       "symbol": "HCLTECH",
       "company": "HCL Technologies Limited",
-      "purpose": "Financial Results/Dividend"
-    },
-    {
-      "date": "2027-01-12",
-      "date_str": "12 Jan",
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services Limited",
       "purpose": "Financial Results/Dividend"
     }
   ]
