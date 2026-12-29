@@ -1,29 +1,22 @@
 {
-  "updated": "2026-12-28T11:10:26.944327Z",
+  "updated": "2026-12-29T03:01:25.060027Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "24-Dec-2026",
+    "date": "28-Dec-2026",
     "fii": {
-      "buy": 7177.25,
-      "sell": 9032.4,
-      "net": -1855.15
+      "buy": 7639.89,
+      "sell": 6341.95,
+      "net": 1297.94
     },
     "dii": {
-      "buy": 14492.91,
-      "sell": 12281.71,
-      "net": 2211.2
+      "buy": 10670.94,
+      "sell": 11112.79,
+      "net": -441.85
     },
-    "net_combined": 356.05
+    "net_combined": 856.09
   },
   "corporate": [
-    {
-      "date": "2026-12-29",
-      "date_str": "29 Dec",
-      "symbol": "GTECJAINX",
-      "company": "G-TEC JAINX EDUCATION LIMITED",
-      "purpose": "Other business matters"
-    },
     {
       "date": "2026-12-30",
       "date_str": "30 Dec",
@@ -95,6 +88,20 @@
       "purpose": "Financial Results"
     },
     {
+      "date": "2026-12-31",
+      "date_str": "31 Dec",
+      "symbol": "TMCINDIA",
+      "company": "TMC Transformers (India) Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-04",
+      "date_str": "04 Jan",
+      "symbol": "MAHESHWARI",
+      "company": "Maheshwari Logistics Limited",
+      "purpose": "Other business matters"
+    },
+    {
       "date": "2027-01-04",
       "date_str": "04 Jan",
       "symbol": "PATANJALI",
@@ -116,10 +123,24 @@
       "purpose": "Financial Results"
     },
     {
+      "date": "2027-01-08",
+      "date_str": "08 Jan",
+      "symbol": "SAGCEM",
+      "company": "Sagar Cements Limited",
+      "purpose": "Fund Raising"
+    },
+    {
       "date": "2027-01-11",
       "date_str": "11 Jan",
       "symbol": "CRAMC",
       "company": "Canara Robeco Asset Management Company",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-11",
+      "date_str": "11 Jan",
+      "symbol": "ICICIAMC",
+      "company": "ICICI Prudential Asset Management Comp",
       "purpose": "Financial Results"
     },
     {
@@ -134,27 +155,6 @@
       "date_str": "12 Jan",
       "symbol": "GMBREW",
       "company": "GM Breweries Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2027-01-12",
-      "date_str": "12 Jan",
-      "symbol": "HCLTECH",
-      "company": "HCL Technologies Limited",
-      "purpose": "Financial Results/Dividend"
-    },
-    {
-      "date": "2027-01-12",
-      "date_str": "12 Jan",
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services Limited",
-      "purpose": "Financial Results/Dividend"
-    },
-    {
-      "date": "2027-01-13",
-      "date_str": "13 Jan",
-      "symbol": "ICICIGI",
-      "company": "ICICI Lombard General Insurance Compan",
       "purpose": "Financial Results"
     }
   ]
