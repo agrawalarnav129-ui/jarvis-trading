@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:01:25.060027Z",
+  "updated": "2026-12-29T10:44:43.723901Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -95,6 +95,20 @@
       "purpose": "Financial Results"
     },
     {
+      "date": "2027-01-01",
+      "date_str": "01 Jan",
+      "symbol": "TFL",
+      "company": "Transwarranty Finance Limited",
+      "purpose": "Fund Raising"
+    },
+    {
+      "date": "2027-01-02",
+      "date_str": "02 Jan",
+      "symbol": "GUJVICTORY",
+      "company": "Gujarat Victory Forgings Limited",
+      "purpose": "Financial Results"
+    },
+    {
       "date": "2027-01-04",
       "date_str": "04 Jan",
       "symbol": "MAHESHWARI",
@@ -141,20 +155,6 @@
       "date_str": "11 Jan",
       "symbol": "ICICIAMC",
       "company": "ICICI Prudential Asset Management Comp",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2027-01-11",
-      "date_str": "11 Jan",
-      "symbol": "KOHINOOR",
-      "company": "Kohinoor Foods Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
-    {
-      "date": "2027-01-12",
-      "date_str": "12 Jan",
-      "symbol": "GMBREW",
-      "company": "GM Breweries Limited",
       "purpose": "Financial Results"
     }
   ]
