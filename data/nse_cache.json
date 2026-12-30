@@ -1,85 +1,22 @@
 {
-  "updated": "2026-12-29T10:44:43.723901Z",
+  "updated": "2026-12-30T03:01:16.018376Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "28-Dec-2026",
+    "date": "29-Dec-2026",
     "fii": {
-      "buy": 7639.89,
-      "sell": 6341.95,
-      "net": 1297.94
+      "buy": 13090.16,
+      "sell": 8359.14,
+      "net": 4731.02
     },
     "dii": {
-      "buy": 10670.94,
-      "sell": 11112.79,
-      "net": -441.85
+      "buy": 14085.27,
+      "sell": 16179.36,
+      "net": -2094.09
     },
-    "net_combined": 856.09
+    "net_combined": 2636.93
   },
   "corporate": [
-    {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "GOODLUCK",
-      "company": "Goodluck India Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "MILEGEARS",
-      "company": "Milestone Gears Limited",
-      "purpose": "Financial Results/Other busine"
-    },
-    {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "MMP",
-      "company": "MMP Industries Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "MONEYBOXX",
-      "company": "Moneyboxx Finance Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "MONOMARK",
-      "company": "Monomark Engineering (India) Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "SUPREMEINF",
-      "company": "Supreme Infrastructure India Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "TECILCHEM",
-      "company": "TECIL Chemicals and Hydro Power Limite",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "UJINPHARMA",
-      "company": "Ujin Pharma Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-30",
-      "date_str": "30 Dec",
-      "symbol": "YESBANK",
-      "company": "Yes Bank Limited",
-      "purpose": "Fund Raising"
-    },
     {
       "date": "2026-12-31",
       "date_str": "31 Dec",
@@ -93,6 +30,20 @@
       "symbol": "TMCINDIA",
       "company": "TMC Transformers (India) Limited",
       "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-01",
+      "date_str": "01 Jan",
+      "symbol": "HEGAM",
+      "company": "HEG Advanced Materials Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-01",
+      "date_str": "01 Jan",
+      "symbol": "STYLEBAAZA",
+      "company": "Baazar Style Retail Limited",
+      "purpose": "Stock Split/Fund Raising"
     },
     {
       "date": "2027-01-01",
@@ -121,6 +72,13 @@
       "symbol": "PATANJALI",
       "company": "Patanjali Foods Limited",
       "purpose": "Buyback"
+    },
+    {
+      "date": "2027-01-07",
+      "date_str": "07 Jan",
+      "symbol": "ANANDRATHI",
+      "company": "Anand Rathi Wealth Limited",
+      "purpose": "Financial Results"
     },
     {
       "date": "2027-01-07",
@@ -155,6 +113,48 @@
       "date_str": "11 Jan",
       "symbol": "ICICIAMC",
       "company": "ICICI Prudential Asset Management Comp",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-11",
+      "date_str": "11 Jan",
+      "symbol": "KOHINOOR",
+      "company": "Kohinoor Foods Limited",
+      "purpose": "Fund Raising/Other business ma"
+    },
+    {
+      "date": "2027-01-11",
+      "date_str": "11 Jan",
+      "symbol": "POONAWALLA",
+      "company": "Poonawalla Fincorp Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-12",
+      "date_str": "12 Jan",
+      "symbol": "GMBREW",
+      "company": "GM Breweries Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-12",
+      "date_str": "12 Jan",
+      "symbol": "HCLTECH",
+      "company": "HCL Technologies Limited",
+      "purpose": "Financial Results/Dividend"
+    },
+    {
+      "date": "2027-01-12",
+      "date_str": "12 Jan",
+      "symbol": "TCS",
+      "company": "Tata Consultancy Services Limited",
+      "purpose": "Financial Results/Dividend"
+    },
+    {
+      "date": "2027-01-13",
+      "date_str": "13 Jan",
+      "symbol": "ICICIGI",
+      "company": "ICICI Lombard General Insurance Compan",
       "purpose": "Financial Results"
     }
   ]
