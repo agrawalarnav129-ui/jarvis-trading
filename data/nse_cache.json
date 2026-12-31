@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T03:01:26.195118Z",
+  "updated": "2026-12-31T10:33:31.417314Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -74,6 +74,13 @@
       "purpose": "Buyback"
     },
     {
+      "date": "2027-01-06",
+      "date_str": "06 Jan",
+      "symbol": "TIPSFILMS",
+      "company": "Tips Films Limited",
+      "purpose": "Financial Results"
+    },
+    {
       "date": "2027-01-07",
       "date_str": "07 Jan",
       "symbol": "ANANDRATHI",
@@ -132,6 +139,13 @@
     {
       "date": "2027-01-12",
       "date_str": "12 Jan",
+      "symbol": "EIMCOELECO",
+      "company": "Eimco Elecon (India) Limited",
+      "purpose": "Financial Results/Other busine"
+    },
+    {
+      "date": "2027-01-12",
+      "date_str": "12 Jan",
       "symbol": "GMBREW",
       "company": "GM Breweries Limited",
       "purpose": "Financial Results"
@@ -142,20 +156,6 @@
       "symbol": "HCLTECH",
       "company": "HCL Technologies Limited",
       "purpose": "Financial Results/Dividend"
-    },
-    {
-      "date": "2027-01-12",
-      "date_str": "12 Jan",
-      "symbol": "TCS",
-      "company": "Tata Consultancy Services Limited",
-      "purpose": "Financial Results/Dividend"
-    },
-    {
-      "date": "2027-01-13",
-      "date_str": "13 Jan",
-      "symbol": "ICICIGI",
-      "company": "ICICI Lombard General Insurance Compan",
-      "purpose": "Financial Results"
     }
   ]
 }
