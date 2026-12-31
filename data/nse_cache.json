@@ -1,36 +1,22 @@
 {
-  "updated": "2026-12-30T10:32:12.469048Z",
+  "updated": "2026-12-31T03:01:26.195118Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "29-Dec-2026",
+    "date": "30-Dec-2026",
     "fii": {
-      "buy": 13090.16,
-      "sell": 8359.14,
-      "net": 4731.02
+      "buy": 13379.39,
+      "sell": 13748.47,
+      "net": -369.08
     },
     "dii": {
-      "buy": 14085.27,
-      "sell": 16179.36,
-      "net": -2094.09
+      "buy": 43576.54,
+      "sell": 41097.16,
+      "net": 2479.38
     },
-    "net_combined": 2636.93
+    "net_combined": 2110.3
   },
   "corporate": [
-    {
-      "date": "2026-12-31",
-      "date_str": "31 Dec",
-      "symbol": "SRGHFL",
-      "company": "SRG Housing Finance Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2026-12-31",
-      "date_str": "31 Dec",
-      "symbol": "TMCINDIA",
-      "company": "TMC Transformers (India) Limited",
-      "purpose": "Financial Results"
-    },
     {
       "date": "2027-01-01",
       "date_str": "01 Jan",
@@ -55,9 +41,23 @@
     {
       "date": "2027-01-02",
       "date_str": "02 Jan",
+      "symbol": "BKMINDST",
+      "company": "Bkm Industries Limited",
+      "purpose": "Other business matters"
+    },
+    {
+      "date": "2027-01-02",
+      "date_str": "02 Jan",
       "symbol": "GUJVICTORY",
       "company": "Gujarat Victory Forgings Limited",
       "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-02",
+      "date_str": "02 Jan",
+      "symbol": "TARC",
+      "company": "TARC Limited",
+      "purpose": "Fund Raising/Other business ma"
     },
     {
       "date": "2027-01-04",
