@@ -2,7 +2,7 @@
   "NIFTY": {
     "symbol": "NIFTY",
     "available": true,
-    "spot": 25078.65,
+    "spot": 25309.9,
     "expiry": "2026-12-31",
     "pcr": 2.38,
     "total_ce_oi": 104325,
@@ -1266,5 +1266,5 @@
     ],
     "source": "Moneycontrol (cached)"
   },
-  "updated": "2026-12-30T11:41:25.521443Z"
+  "updated": "2026-12-31T12:02:55.352014Z"
 }
