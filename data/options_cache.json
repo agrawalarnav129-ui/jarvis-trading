@@ -2,105 +2,170 @@
   "NIFTY": {
     "symbol": "NIFTY",
     "available": true,
-    "spot": 25309.9,
-    "expiry": "2026-12-31",
-    "pcr": 2.38,
-    "total_ce_oi": 104325,
-    "total_pe_oi": 248000,
-    "max_pain": 26000.0,
+    "spot": 25275.5,
+    "expiry": "2027-01-05",
+    "pcr": 0.8,
+    "total_ce_oi": 207391015,
+    "total_pe_oi": 165174750,
+    "max_pain": 25300.0,
     "support": 25000.0,
-    "resistance": 25000.0,
+    "resistance": 26500.0,
     "atm_iv": null,
     "chain": [
       {
-        "strike": 12000.0,
-        "ceOI": 0,
-        "peOI": 1025
+        "strike": 24550.0,
+        "ceOI": 31395,
+        "peOI": 1903460
       },
       {
-        "strike": 13000.0,
-        "ceOI": 0,
-        "peOI": 2025
+        "strike": 24600.0,
+        "ceOI": 65715,
+        "peOI": 6369935
       },
       {
-        "strike": 14000.0,
-        "ceOI": 0,
-        "peOI": 2225
+        "strike": 24650.0,
+        "ceOI": 24505,
+        "peOI": 2020525
       },
       {
-        "strike": 15000.0,
-        "ceOI": 0,
-        "peOI": 1400
+        "strike": 24700.0,
+        "ceOI": 130715,
+        "peOI": 6417255
       },
       {
-        "strike": 16000.0,
-        "ceOI": 50,
-        "peOI": 2425
+        "strike": 24750.0,
+        "ceOI": 54795,
+        "peOI": 3800615
       },
       {
-        "strike": 17000.0,
-        "ceOI": 0,
-        "peOI": 2850
+        "strike": 24800.0,
+        "ceOI": 288340,
+        "peOI": 8567065
       },
       {
-        "strike": 18000.0,
-        "ceOI": 0,
-        "peOI": 5950
+        "strike": 24850.0,
+        "ceOI": 94250,
+        "peOI": 4512495
       },
       {
-        "strike": 19000.0,
-        "ceOI": 125,
-        "peOI": 1800
+        "strike": 24900.0,
+        "ceOI": 255060,
+        "peOI": 5501535
       },
       {
-        "strike": 20000.0,
-        "ceOI": 0,
-        "peOI": 12325
-      },
-      {
-        "strike": 21000.0,
-        "ceOI": 0,
-        "peOI": 14025
-      },
-      {
-        "strike": 22000.0,
-        "ceOI": 675,
-        "peOI": 23425
-      },
-      {
-        "strike": 23000.0,
-        "ceOI": 4875,
-        "peOI": 27350
-      },
-      {
-        "strike": 24000.0,
-        "ceOI": 3375,
-        "peOI": 27150
+        "strike": 24950.0,
+        "ceOI": 207350,
+        "peOI": 3555630
       },
       {
         "strike": 25000.0,
-        "ceOI": 28925,
-        "peOI": 56150
+        "ceOI": 1801865,
+        "peOI": 11821290
+      },
+      {
+        "strike": 25050.0,
+        "ceOI": 531115,
+        "peOI": 4388475
+      },
+      {
+        "strike": 25100.0,
+        "ceOI": 2109640,
+        "peOI": 8660405
+      },
+      {
+        "strike": 25150.0,
+        "ceOI": 1133405,
+        "peOI": 5386810
+      },
+      {
+        "strike": 25200.0,
+        "ceOI": 5633225,
+        "peOI": 10122125
+      },
+      {
+        "strike": 25250.0,
+        "ceOI": 4332575,
+        "peOI": 5293730
+      },
+      {
+        "strike": 25300.0,
+        "ceOI": 8466575,
+        "peOI": 6514040
+      },
+      {
+        "strike": 25350.0,
+        "ceOI": 4633525,
+        "peOI": 1610180
+      },
+      {
+        "strike": 25400.0,
+        "ceOI": 8547565,
+        "peOI": 2926300
+      },
+      {
+        "strike": 25450.0,
+        "ceOI": 6583395,
+        "peOI": 688480
+      },
+      {
+        "strike": 25500.0,
+        "ceOI": 12709580,
+        "peOI": 2835235
+      },
+      {
+        "strike": 25550.0,
+        "ceOI": 5180955,
+        "peOI": 354835
+      },
+      {
+        "strike": 25600.0,
+        "ceOI": 12896520,
+        "peOI": 947830
+      },
+      {
+        "strike": 25650.0,
+        "ceOI": 4857190,
+        "peOI": 111670
+      },
+      {
+        "strike": 25700.0,
+        "ceOI": 7791810,
+        "peOI": 415675
+      },
+      {
+        "strike": 25750.0,
+        "ceOI": 5052710,
+        "peOI": 86710
+      },
+      {
+        "strike": 25800.0,
+        "ceOI": 8896550,
+        "peOI": 727935
+      },
+      {
+        "strike": 25850.0,
+        "ceOI": 4102085,
+        "peOI": 56940
+      },
+      {
+        "strike": 25900.0,
+        "ceOI": 8592025,
+        "peOI": 131690
+      },
+      {
+        "strike": 25950.0,
+        "ceOI": 2067520,
+        "peOI": 17875
       },
       {
         "strike": 26000.0,
-        "ceOI": 6225,
-        "peOI": 49800
+        "ceOI": 13001690,
+        "peOI": 635570
       },
       {
-        "strike": 27000.0,
-        "ceOI": 27525,
-        "peOI": 10575
-      },
-      {
-        "strike": 28000.0,
-        "ceOI": 11250,
-        "peOI": 7500
-      },
-      {
-        "strike": 29000.0,
-        "ceOI": 21300,
-        "peOI": 0
+        "strike": 26050.0,
+        "ceOI": 2090855,
+        "peOI": 10595
       }
     ],
     "source": "Moneycontrol"
@@ -1266,5 +1331,5 @@
     ],
     "source": "Moneycontrol (cached)"
   },
-  "updated": "2026-12-31T12:02:55.352014Z"
+  "updated": "2027-01-01T12:25:22.143747Z"
 }
