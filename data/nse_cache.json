@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:01:15.588460Z",
+  "updated": "2027-01-01T10:54:31.429872Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
@@ -146,16 +146,16 @@
     {
       "date": "2027-01-12",
       "date_str": "12 Jan",
+      "symbol": "SWARAJENG",
+      "company": "Swaraj Engines Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-12",
+      "date_str": "12 Jan",
       "symbol": "TCS",
       "company": "Tata Consultancy Services Limited",
       "purpose": "Financial Results/Dividend"
-    },
-    {
-      "date": "2027-01-13",
-      "date_str": "13 Jan",
-      "symbol": "ELECON",
-      "company": "Elecon Engineering Company Limited",
-      "purpose": "Financial Results/Other busine"
     }
   ]
 }
