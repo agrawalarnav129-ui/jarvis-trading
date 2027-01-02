@@ -1,43 +1,22 @@
 {
-  "updated": "2027-01-01T10:54:31.429872Z",
+  "updated": "2027-01-02T03:00:46.326741Z",
   "fii_dii": {
     "available": true,
     "source": "NSE provisional",
-    "date": "31-Dec-2026",
+    "date": "01-Jan-2027",
     "fii": {
-      "buy": 8812.41,
-      "sell": 7319.79,
-      "net": 1492.62
+      "buy": 1312.25,
+      "sell": 1995.9,
+      "net": -683.65
     },
     "dii": {
-      "buy": 14878.33,
-      "sell": 13595.83,
-      "net": 1282.5
+      "buy": 9280.52,
+      "sell": 10496.13,
+      "net": -1215.61
     },
-    "net_combined": 2775.12
+    "net_combined": -1899.26
   },
   "corporate": [
-    {
-      "date": "2027-01-02",
-      "date_str": "02 Jan",
-      "symbol": "BKMINDST",
-      "company": "Bkm Industries Limited",
-      "purpose": "Other business matters"
-    },
-    {
-      "date": "2027-01-02",
-      "date_str": "02 Jan",
-      "symbol": "GUJVICTORY",
-      "company": "Gujarat Victory Forgings Limited",
-      "purpose": "Financial Results"
-    },
-    {
-      "date": "2027-01-02",
-      "date_str": "02 Jan",
-      "symbol": "TARC",
-      "company": "TARC Limited",
-      "purpose": "Fund Raising/Other business ma"
-    },
     {
       "date": "2027-01-04",
       "date_str": "04 Jan",
@@ -83,6 +62,13 @@
     {
       "date": "2027-01-08",
       "date_str": "08 Jan",
+      "symbol": "DIGJAMLMTD",
+      "company": "Digjam Limited",
+      "purpose": "Financial Results"
+    },
+    {
+      "date": "2027-01-08",
+      "date_str": "08 Jan",
       "symbol": "PLASTIBLEN",
       "company": "Plastiblends India Limited",
       "purpose": "Financial Results"
@@ -93,6 +79,13 @@
       "symbol": "SAGCEM",
       "company": "Sagar Cements Limited",
       "purpose": "Fund Raising"
+    },
+    {
+      "date": "2027-01-09",
+      "date_str": "09 Jan",
+      "symbol": "DMART",
+      "company": "Avenue Supermarts Limited",
+      "purpose": "Financial Results"
     },
     {
       "date": "2027-01-11",
@@ -156,6 +149,13 @@
       "symbol": "TCS",
       "company": "Tata Consultancy Services Limited",
       "purpose": "Financial Results/Dividend"
+    },
+    {
+      "date": "2027-01-13",
+      "date_str": "13 Jan",
+      "symbol": "ELECON",
+      "company": "Elecon Engineering Company Limited",
+      "purpose": "Financial Results/Other busine"
     }
   ]
 }
